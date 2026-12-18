@@ -13,7 +13,7 @@
       "orcid": "0009-0009-6559-0500"
     }
   ],
-  "description": "<p>Code, trained mask, analysis plans and derived scores for the article <em>SongSieve: Enhancing bird recordings without losing protected BirdNET detections by keeping bioacoustic foundation models in the loop</em> (submitted to Ecological Informatics).</p><p>SongSieve puts two frozen BirdNET releases (BirdNET+ v3.0 and BirdNET v2.4) in the selection loop of bird-audio enhancement, so that no protected detection is lost. The archive replays every primary and follow-up analysis without audio, regenerates all figures and the graphical abstract byte for byte, and includes the freeze records and original frozen files.</p><p>Licenses: code (*.py) MIT; trained mask CC BY-NC-SA 4.0; data, derived scores and documentation CC BY 4.0. See LICENSE and LICENSE-DATA.</p>",
+  "description": "<p>Code, trained mask, analysis plans and derived scores for the article <em>SongSieve: Bioacoustic foundation models in the loop for detection-preserving enhancement of bird vocalizations</em> (submitted to Ecological Informatics).</p><p>SongSieve puts two frozen BirdNET releases (BirdNET+ v3.0 and BirdNET v2.4) in the selection loop of bird-audio enhancement, so that no protected detection is lost. The archive replays every primary and follow-up analysis without audio, regenerates all figures and the graphical abstract byte for byte, and includes the freeze records and original frozen files.</p><p>Licenses: code (*.py) MIT; trained mask CC BY-NC-SA 4.0; data, derived scores and documentation CC BY 4.0. See LICENSE and LICENSE-DATA.</p>",
   "license": "MIT",
   "access_right": "open",
   "keywords": [

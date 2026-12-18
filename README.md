@@ -11,7 +11,7 @@
 [![Model: CC BY-NC-SA 4.0](https://img.shields.io/badge/model-CC%20BY--NC--SA%204.0-1B2A41.svg)](LICENSE-DATA)
 [![Python 3.14](https://img.shields.io/badge/python-3.14-1B2A41.svg)](README.txt)
 
-Code, trained mask, analysis plans and derived scores for the article *SongSieve: Enhancing bird recordings without losing protected BirdNET detections by keeping bioacoustic foundation models in the loop* (submitted to Ecological Informatics).
+Code, trained mask, analysis plans and derived scores for the article *SongSieve: Bioacoustic foundation models in the loop for detection-preserving enhancement of bird vocalizations* (submitted to Ecological Informatics).
 
 Noise reduction can remove the detections that a passive acoustic monitoring archive relies on. SongSieve puts two frozen BirdNET releases (BirdNET+ v3.0 and BirdNET v2.4) in the selection loop, without retraining or calibration. For each proposed species in a 15-s clip, a species-conditioned U-Net and observation-adding candidates produce progressively gentler renderings. The first waveform whose verifier scores drop by at most 0.07 while still meeting every protected threshold (0.25, 0.5, 0.8) that the original met is delivered, and the normalized original is the fallback, so no protected detection is lost. Perch v2, an independent bioacoustic foundation model, scores the results and takes no part in selection.
 
@@ -112,7 +112,7 @@ Not included: third-party classifier weights (BirdNET+ v3.0, BirdNET v2.4, Perch
 ```bibtex
 @article{bay2026songsieve_article,
   author  = {Bay, Yong Yi and Yearick, Kathleen A.},
-  title   = {{SongSieve}: Enhancing bird recordings without losing protected {BirdNET} detections by keeping bioacoustic foundation models in the loop},
+  title   = {{SongSieve}: Bioacoustic foundation models in the loop for detection-preserving enhancement of bird vocalizations},
   journal = {Ecological Informatics},
   year    = {2026},
   note    = {Submitted}
