@@ -14,6 +14,7 @@ license:
   - CC-BY-NC-SA-4.0
 version: 1.0.0
 date-released: 2026-12-18
+doi: 10.5281/zenodo.25385530
 repository-code: "https://github.com/bay-yearick-lab/songsieve"
 keywords:
   - passive-acoustic-monitoring

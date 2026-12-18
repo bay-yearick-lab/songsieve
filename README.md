@@ -4,6 +4,7 @@
 
 # SongSieve
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25385530.svg)](https://doi.org/10.5281/zenodo.25385530)
 [![replay](https://github.com/bay-yearick-lab/songsieve/actions/workflows/replay.yml/badge.svg)](https://github.com/bay-yearick-lab/songsieve/actions/workflows/replay.yml)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-1B2A41.svg)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-1B2A41.svg)](LICENSE-DATA)
@@ -121,10 +122,12 @@ Not included: third-party classifier weights (BirdNET+ v3.0, BirdNET v2.4, Perch
   author       = {Bay, Yong Yi and Yearick, Kathleen A.},
   title        = {{SongSieve}: code, trained mask and paired scores for detection-preserving enhancement of bird vocalizations},
   year         = {2026},
-  howpublished = {GitHub repository},
-  url          = {https://github.com/bay-yearick-lab/songsieve}
+  howpublished = {Zenodo, version 1.0.0},
+  doi          = {10.5281/zenodo.25385531}
 }
 ```
+
+Version 1.0.0 (doi:10.5281/zenodo.25385531) is the version described in the article. The concept DOI [10.5281/zenodo.25385530](https://doi.org/10.5281/zenodo.25385530) always resolves to the latest version.
 
 ## License
 
