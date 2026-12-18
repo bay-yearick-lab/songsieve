@@ -4,14 +4,16 @@ title: "SongSieve: code, trained mask and paired scores for detection-preserving
 authors:
   - family-names: Bay
     given-names: "Yong Yi"
+    orcid: "https://orcid.org/0009-0006-6464-5344"
   - family-names: Yearick
     given-names: "Kathleen A."
+    orcid: "https://orcid.org/0009-0009-6559-0500"
 license:
   - MIT
   - CC-BY-4.0
   - CC-BY-NC-SA-4.0
 version: 1.0.0
-date-released: 2026-12-17
+date-released: 2026-12-18
 repository-code: "https://github.com/bay-yearick-lab/songsieve"
 keywords:
   - passive-acoustic-monitoring
@@ -26,8 +28,10 @@ preferred-citation:
   authors:
     - family-names: Bay
       given-names: "Yong Yi"
+      orcid: "https://orcid.org/0009-0006-6464-5344"
     - family-names: Yearick
       given-names: "Kathleen A."
+      orcid: "https://orcid.org/0009-0009-6559-0500"
   year: 2026
   journal: "Ecological Informatics"
   notes: "Submitted"
