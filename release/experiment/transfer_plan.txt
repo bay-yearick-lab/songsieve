@@ -1,0 +1,27 @@
+Timing selector | new-date evaluation | 17 December 2026
+
+Written after the two development replays and before scoring any new
+date. Do not use the original eastern or western test recordings to
+select the policy. Keep the original field study and hypotheses unchanged.
+
+From Zenodo 7079380 remove all calendar dates present in ssw_files.txt.
+On each remaining date take the two files nearest 12:00 UTC by start
+minute, ties by filename, or the only file if just one exists. This gives
+17 files from nine dates. Traverse nonoverlapping complete 15 s windows
+in random.Random("timing8" + filename including extension).sample order
+(sample the entire index range). Retain the first 12 eligible clips per
+file or all if fewer. Use one target per clip: highest rounded BirdNET+
+maximum >= 0.25 among bird labels covered by both models; ties by V3
+index. Use the original taxonomy including the two explicit bird additions.
+No annotations or Perch outcomes enter this evaluation.
+
+Primary descriptive endpoint: percentage reduction in changed binary
+verifier-window decisions at 0.8, clip to refine, pooled over sampled
+proposals. Count both gains and losses. Pair within clip, resample all
+nine dates together with their clips, 10,000 draws, seed 7; report 95%
+percentile interval excluding undefined draws and their count. Show date
+counts, improvements and enhancements. Also report positive-window and
+exact 0.8 policies and number of non-reference candidates scored. Audit
+the common clip bounds and the change-set inclusion for each proposal.
+Report even null effects. This tests timing fidelity on new dates at one
+site, not annotation accuracy, raw survey yield or geographic transfer.

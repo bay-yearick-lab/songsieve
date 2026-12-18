@@ -1,0 +1,438 @@
+{
+  "ssw": {
+    "checks": 11709,
+    "identified": 1729,
+    "overlap_half": 1687,
+    "overlap_one": 1547,
+    "raw_all": 1118,
+    "outside": 43,
+    "outside_labels": 3,
+    "arms": {
+      "unprocessed": {
+        "corroborated": {
+          "f": {
+            "raw": 175,
+            "added": 0,
+            "records": []
+          },
+          "day": {
+            "raw": 141,
+            "added": 0,
+            "records": []
+          }
+        },
+        "matched": 1075,
+        "unmatched": 364,
+        "gained": 0,
+        "lost": 0,
+        "station": 325,
+        "below": 0,
+        "station_unmatched": 37,
+        "added_matched": 0,
+        "added_unmatched": 0,
+        "two_stage": 325,
+        "two_stage_unmatched": 37,
+        "v1": 343,
+        "v1_unmatched": 47
+      },
+      "SongSieve": {
+        "corroborated": {
+          "f": {
+            "raw": 175,
+            "added": 0,
+            "records": []
+          },
+          "day": {
+            "raw": 141,
+            "added": 0,
+            "records": []
+          }
+        },
+        "matched": 1129,
+        "unmatched": 353,
+        "gained": 125,
+        "lost": 71,
+        "station": 329,
+        "below": 50,
+        "station_unmatched": 30,
+        "added_matched": 8,
+        "added_unmatched": 0,
+        "two_stage": 407,
+        "two_stage_unmatched": 39,
+        "v1": 426,
+        "v1_unmatched": 58
+      },
+      "nr_stat": {
+        "corroborated": {
+          "f": {
+            "raw": 175,
+            "added": 1,
+            "records": [
+              [
+                "SSW_101_20170415_152049Z",
+                "Megaceryle alcyon"
+              ]
+            ]
+          },
+          "day": {
+            "raw": 141,
+            "added": 1,
+            "records": [
+              [
+                "20170415",
+                "Megaceryle alcyon"
+              ]
+            ]
+          }
+        },
+        "matched": 1068,
+        "unmatched": 332,
+        "gained": 77,
+        "lost": 84,
+        "station": 330,
+        "below": -12,
+        "station_unmatched": 35,
+        "added_matched": 11,
+        "added_unmatched": 0,
+        "two_stage": 409,
+        "two_stage_unmatched": 42,
+        "v1": 426,
+        "v1_unmatched": 60
+      },
+      "nr_ns": {
+        "corroborated": {
+          "f": {
+            "raw": 175,
+            "added": 1,
+            "records": [
+              [
+                "SSW_101_20170415_152049Z",
+                "Megaceryle alcyon"
+              ]
+            ]
+          },
+          "day": {
+            "raw": 141,
+            "added": 1,
+            "records": [
+              [
+                "20170415",
+                "Megaceryle alcyon"
+              ]
+            ]
+          }
+        },
+        "matched": 1044,
+        "unmatched": 315,
+        "gained": 75,
+        "lost": 106,
+        "station": 325,
+        "below": -31,
+        "station_unmatched": 35,
+        "added_matched": 6,
+        "added_unmatched": 1,
+        "two_stage": 386,
+        "two_stage_unmatched": 42,
+        "v1": 410,
+        "v1_unmatched": 57
+      }
+    },
+    "reselected_ci": [
+      -14.0,
+      10.0
+    ]
+  },
+  "pm": {
+    "checks": 34881,
+    "identified": 6542,
+    "overlap_half": 6196,
+    "overlap_one": 5565,
+    "raw_all": 2892,
+    "outside": 22,
+    "outside_labels": 0,
+    "arms": {
+      "unprocessed": {
+        "corroborated": {
+          "f": {
+            "raw": 425,
+            "added": 0,
+            "records": []
+          },
+          "day": {
+            "raw": 68,
+            "added": 0,
+            "records": []
+          }
+        },
+        "matched": 2870,
+        "unmatched": 105,
+        "gained": 0,
+        "lost": 0,
+        "station": 1235,
+        "below": 0,
+        "station_unmatched": 12,
+        "added_matched": 0,
+        "added_unmatched": 0,
+        "two_stage": 1235,
+        "two_stage_unmatched": 12,
+        "v1": 1470,
+        "v1_unmatched": 16
+      },
+      "SongSieve": {
+        "corroborated": {
+          "f": {
+            "raw": 425,
+            "added": 9,
+            "records": [
+              [
+                "1_11",
+                "Pipilo erythrophthalmus"
+              ],
+              [
+                "1_18",
+                "Pipilo erythrophthalmus"
+              ],
+              [
+                "1_27",
+                "Melanerpes carolinus"
+              ],
+              [
+                "1_27",
+                "Pipilo erythrophthalmus"
+              ],
+              [
+                "1_28",
+                "Pipilo erythrophthalmus"
+              ],
+              [
+                "2_10",
+                "Geothlypis formosa"
+              ],
+              [
+                "2_5",
+                "Piranga olivacea"
+              ],
+              [
+                "4_15",
+                "Dryobates pubescens"
+              ],
+              [
+                "4_21",
+                "Dryobates pubescens"
+              ]
+            ]
+          },
+          "day": {
+            "raw": 68,
+            "added": 0,
+            "records": []
+          }
+        },
+        "matched": 3258,
+        "unmatched": 117,
+        "gained": 508,
+        "lost": 120,
+        "station": 1232,
+        "below": 391,
+        "station_unmatched": 11,
+        "added_matched": 78,
+        "added_unmatched": 2,
+        "two_stage": 1595,
+        "two_stage_unmatched": 17,
+        "v1": 1871,
+        "v1_unmatched": 27
+      },
+      "nr_stat": {
+        "corroborated": {
+          "f": {
+            "raw": 425,
+            "added": 1,
+            "records": [
+              [
+                "1_29",
+                "Mniotilta varia"
+              ]
+            ]
+          },
+          "day": {
+            "raw": 68,
+            "added": 0,
+            "records": []
+          }
+        },
+        "matched": 2883,
+        "unmatched": 90,
+        "gained": 198,
+        "lost": 185,
+        "station": 1246,
+        "below": 2,
+        "station_unmatched": 8,
+        "added_matched": 54,
+        "added_unmatched": 0,
+        "two_stage": 1493,
+        "two_stage_unmatched": 11,
+        "v1": 1752,
+        "v1_unmatched": 20
+      },
+      "nr_ns": {
+        "corroborated": {
+          "f": {
+            "raw": 425,
+            "added": 1,
+            "records": [
+              [
+                "2_5",
+                "Piranga olivacea"
+              ]
+            ]
+          },
+          "day": {
+            "raw": 68,
+            "added": 0,
+            "records": []
+          }
+        },
+        "matched": 2900,
+        "unmatched": 93,
+        "gained": 245,
+        "lost": 215,
+        "station": 1235,
+        "below": 30,
+        "station_unmatched": 10,
+        "added_matched": 58,
+        "added_unmatched": 0,
+        "two_stage": 1501,
+        "two_stage_unmatched": 13,
+        "v1": 1773,
+        "v1_unmatched": 21
+      }
+    },
+    "reselected_ci": [
+      -31.0,
+      0.0
+    ]
+  },
+  "sne": {
+    "checks": 14166,
+    "identified": 3204,
+    "overlap_half": 3169,
+    "overlap_one": 3091,
+    "raw_all": 1791,
+    "outside": 400,
+    "outside_labels": 309,
+    "arms": {
+      "unprocessed": {
+        "corroborated": {
+          "f": {
+            "raw": 169,
+            "added": 0,
+            "records": []
+          },
+          "day": {
+            "raw": 53,
+            "added": 0,
+            "records": []
+          }
+        },
+        "matched": 1391,
+        "unmatched": 260,
+        "gained": 0,
+        "lost": 0,
+        "station": 656,
+        "below": 0,
+        "station_unmatched": 51,
+        "added_matched": 0,
+        "added_unmatched": 0,
+        "two_stage": 656,
+        "two_stage_unmatched": 51,
+        "v1": 686,
+        "v1_unmatched": 67
+      },
+      "SongSieve": {
+        "corroborated": {
+          "f": {
+            "raw": 169,
+            "added": 0,
+            "records": []
+          },
+          "day": {
+            "raw": 53,
+            "added": 0,
+            "records": []
+          }
+        },
+        "matched": 1398,
+        "unmatched": 232,
+        "gained": 94,
+        "lost": 87,
+        "station": 655,
+        "below": 8,
+        "station_unmatched": 47,
+        "added_matched": 25,
+        "added_unmatched": 4,
+        "two_stage": 768,
+        "two_stage_unmatched": 61,
+        "v1": 816,
+        "v1_unmatched": 85
+      },
+      "nr_stat": {
+        "corroborated": {
+          "f": {
+            "raw": 169,
+            "added": 0,
+            "records": []
+          },
+          "day": {
+            "raw": 53,
+            "added": 0,
+            "records": []
+          }
+        },
+        "matched": 1388,
+        "unmatched": 252,
+        "gained": 63,
+        "lost": 66,
+        "station": 654,
+        "below": -1,
+        "station_unmatched": 52,
+        "added_matched": 12,
+        "added_unmatched": 4,
+        "two_stage": 729,
+        "two_stage_unmatched": 61,
+        "v1": 775,
+        "v1_unmatched": 83
+      },
+      "nr_ns": {
+        "corroborated": {
+          "f": {
+            "raw": 169,
+            "added": 0,
+            "records": []
+          },
+          "day": {
+            "raw": 53,
+            "added": 0,
+            "records": []
+          }
+        },
+        "matched": 1346,
+        "unmatched": 238,
+        "gained": 67,
+        "lost": 112,
+        "station": 646,
+        "below": -35,
+        "station_unmatched": 48,
+        "added_matched": 14,
+        "added_unmatched": 3,
+        "two_stage": 719,
+        "two_stage_unmatched": 56,
+        "v1": 773,
+        "v1_unmatched": 82
+      }
+    },
+    "reselected_ci": [
+      -17.0,
+      4.0
+    ]
+  }
+}

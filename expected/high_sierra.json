@@ -1,0 +1,463 @@
+{
+  "clips": 3982,
+  "identified": 3385,
+  "shared": 2225,
+  "shared_matched": 1466,
+  "shared_identical": 2225,
+  "dates": [
+    "20150708",
+    "20150709",
+    "20150710",
+    "20150711",
+    "20150712"
+  ],
+  "v3": {
+    "proposals": 2256,
+    "matched": 1466,
+    "checks": 11466,
+    "eligible": 2719,
+    "empty": 2215,
+    "missing24": 12,
+    "missing_perch": 6,
+    "matched_missing": 0,
+    "species": {
+      "Actitis macularius": 12,
+      "Anas platyrhynchos": 2,
+      "Anthus rubescens": 352,
+      "Catharus guttatus": 96,
+      "Colaptes auratus": 2,
+      "Junco hyemalis": 61,
+      "Leucosticte tephrocotis": 99,
+      "Passerella iliaca": 5,
+      "Setophaga coronata": 7,
+      "Sialia currucoides": 11,
+      "Turdus migratorius": 51,
+      "Vireo gilvus": 4,
+      "Zonotrichia leucophrys": 764
+    },
+    "arms": {
+      "song": {
+        "enhanced": 1471,
+        "fraction": 0.6520390070921985,
+        "bird": [
+          568,
+          34
+        ],
+        "perch": [
+          990,
+          289
+        ],
+        "corroborated_files": 121,
+        "corroborated_dates": 32
+      },
+      "raw": {
+        "enhanced": 0,
+        "fraction": 0.0,
+        "bird": [
+          481,
+          26
+        ],
+        "perch": [
+          1041,
+          311
+        ],
+        "corroborated_files": 121,
+        "corroborated_dates": 32
+      },
+      "nr_stat": {
+        "enhanced": 1892,
+        "fraction": 0.8386524822695035,
+        "bird": [
+          544,
+          29
+        ],
+        "perch": [
+          988,
+          286
+        ],
+        "corroborated_files": 120,
+        "corroborated_dates": 32
+      },
+      "nr_ns": {
+        "enhanced": 1961,
+        "fraction": 0.8692375886524822,
+        "bird": [
+          559,
+          35
+        ],
+        "perch": [
+          987,
+          296
+        ],
+        "corroborated_files": 121,
+        "corroborated_dates": 34
+      }
+    },
+    "contrasts": {
+      "raw": {
+        "est": -51,
+        "ci": [
+          -85.0,
+          -17.0
+        ],
+        "dates": [
+          2,
+          -6,
+          -20,
+          -18,
+          -9
+        ],
+        "p": 0.125,
+        "omit": [
+          -53,
+          -31
+        ],
+        "gained": 45,
+        "lost": 96,
+        "common": -51,
+        "excluding_split": -51,
+        "other": -35
+      },
+      "nr_stat": {
+        "est": 2,
+        "ci": [
+          -36.0,
+          35.099999999998545
+        ],
+        "dates": [
+          7,
+          11,
+          -14,
+          -1,
+          -1
+        ],
+        "p": 1.0,
+        "omit": [
+          -9,
+          16
+        ],
+        "gained": 81,
+        "lost": 79,
+        "common": 2,
+        "excluding_split": 2,
+        "other": 7
+      },
+      "nr_ns": {
+        "est": 3,
+        "ci": [
+          -50.0,
+          35.0
+        ],
+        "dates": [
+          6,
+          9,
+          -20,
+          4,
+          4
+        ],
+        "p": 1.0,
+        "omit": [
+          -6,
+          23
+        ],
+        "gained": 88,
+        "lost": 85,
+        "common": 3,
+        "excluding_split": 3,
+        "other": 7
+      }
+    }
+  },
+  "west": {
+    "proposals": 2772,
+    "matched": 1779,
+    "checks": 14007,
+    "eligible": 3385,
+    "empty": 1940,
+    "missing24": 30,
+    "missing_perch": 8,
+    "matched_missing": 0,
+    "species": {
+      "Actitis macularius": 12,
+      "Anas platyrhynchos": 2,
+      "Anthus rubescens": 352,
+      "Catharus guttatus": 96,
+      "Colaptes auratus": 2,
+      "Empidonax oberholseri": 2,
+      "Haemorhous cassinii": 4,
+      "Junco hyemalis": 61,
+      "Leucosticte tephrocotis": 99,
+      "Nucifraga columbiana": 95,
+      "Passerella iliaca": 5,
+      "Poecile gambeli": 26,
+      "Salpinctes obsoletus": 186,
+      "Setophaga coronata": 7,
+      "Sialia currucoides": 11,
+      "Turdus migratorius": 51,
+      "Vireo gilvus": 4,
+      "Zonotrichia leucophrys": 764
+    },
+    "arms": {
+      "song": {
+        "enhanced": 1794,
+        "fraction": 0.6471861471861472,
+        "bird": [
+          685,
+          52
+        ],
+        "perch": [
+          1150,
+          316
+        ],
+        "corroborated_files": 165,
+        "corroborated_dates": 42
+      },
+      "raw": {
+        "enhanced": 0,
+        "fraction": 0.0,
+        "bird": [
+          585,
+          43
+        ],
+        "perch": [
+          1202,
+          349
+        ],
+        "corroborated_files": 167,
+        "corroborated_dates": 43
+      },
+      "nr_stat": {
+        "enhanced": 2358,
+        "fraction": 0.8506493506493507,
+        "bird": [
+          667,
+          49
+        ],
+        "perch": [
+          1152,
+          323
+        ],
+        "corroborated_files": 167,
+        "corroborated_dates": 43
+      },
+      "nr_ns": {
+        "enhanced": 2446,
+        "fraction": 0.8823953823953824,
+        "bird": [
+          688,
+          59
+        ],
+        "perch": [
+          1139,
+          334
+        ],
+        "corroborated_files": 164,
+        "corroborated_dates": 44
+      }
+    },
+    "contrasts": {
+      "raw": {
+        "est": -52,
+        "ci": [
+          -89.0,
+          -15.0
+        ],
+        "dates": [
+          2,
+          -6,
+          -23,
+          -15,
+          -10
+        ],
+        "p": 0.125,
+        "omit": [
+          -54,
+          -29
+        ],
+        "gained": 63,
+        "lost": 115,
+        "common": -51,
+        "excluding_split": -52,
+        "other": -36
+      },
+      "nr_stat": {
+        "est": -2,
+        "ci": [
+          -44.0,
+          33.0
+        ],
+        "dates": [
+          7,
+          9,
+          -16,
+          1,
+          -3
+        ],
+        "p": 1.0,
+        "omit": [
+          -11,
+          14
+        ],
+        "gained": 106,
+        "lost": 108,
+        "common": 2,
+        "excluding_split": -2,
+        "other": 3
+      },
+      "nr_ns": {
+        "est": 11,
+        "ci": [
+          -55.0,
+          52.0
+        ],
+        "dates": [
+          6,
+          10,
+          -24,
+          12,
+          7
+        ],
+        "p": 0.8125,
+        "omit": [
+          -1,
+          35
+        ],
+        "gained": 114,
+        "lost": 103,
+        "common": 3,
+        "excluding_split": 11,
+        "other": 15
+      }
+    }
+  },
+  "keep_raw": {
+    "matched": 1325,
+    "unmatched": 11275,
+    "v3": {
+      "verified": 2250,
+      "song": {
+        "matched": 9,
+        "unmatched": 1,
+        "file": [
+          [
+            "HSN_064_20150711_074105",
+            "Leucosticte tephrocotis"
+          ]
+        ],
+        "day": [
+          [
+            "20150711",
+            "Leucosticte tephrocotis"
+          ]
+        ]
+      },
+      "nr_stat": {
+        "matched": 6,
+        "unmatched": 1,
+        "file": [
+          [
+            "HSN_057_20150711_070105",
+            "Leucosticte tephrocotis"
+          ],
+          [
+            "HSN_064_20150711_074105",
+            "Leucosticte tephrocotis"
+          ]
+        ],
+        "day": [
+          [
+            "20150711",
+            "Leucosticte tephrocotis"
+          ]
+        ]
+      },
+      "nr_ns": {
+        "matched": 7,
+        "unmatched": 3,
+        "file": [
+          [
+            "HSN_016_20150709_081805",
+            "Leucosticte tephrocotis"
+          ],
+          [
+            "HSN_064_20150711_074105",
+            "Leucosticte tephrocotis"
+          ]
+        ],
+        "day": [
+          [
+            "20150709",
+            "Leucosticte tephrocotis"
+          ],
+          [
+            "20150711",
+            "Leucosticte tephrocotis"
+          ]
+        ]
+      }
+    },
+    "west": {
+      "verified": 2764,
+      "song": {
+        "matched": 15,
+        "unmatched": 2,
+        "file": [
+          [
+            "HSN_064_20150711_074105",
+            "Leucosticte tephrocotis"
+          ]
+        ],
+        "day": [
+          [
+            "20150711",
+            "Leucosticte tephrocotis"
+          ]
+        ]
+      },
+      "nr_stat": {
+        "matched": 19,
+        "unmatched": 2,
+        "file": [
+          [
+            "HSN_057_20150711_070105",
+            "Leucosticte tephrocotis"
+          ],
+          [
+            "HSN_064_20150711_074105",
+            "Leucosticte tephrocotis"
+          ]
+        ],
+        "day": [
+          [
+            "20150711",
+            "Leucosticte tephrocotis"
+          ]
+        ]
+      },
+      "nr_ns": {
+        "matched": 14,
+        "unmatched": 3,
+        "file": [
+          [
+            "HSN_016_20150709_081805",
+            "Leucosticte tephrocotis"
+          ],
+          [
+            "HSN_064_20150711_074105",
+            "Leucosticte tephrocotis"
+          ]
+        ],
+        "day": [
+          [
+            "20150709",
+            "Leucosticte tephrocotis"
+          ],
+          [
+            "20150711",
+            "Leucosticte tephrocotis"
+          ]
+        ]
+      }
+    }
+  }
+}

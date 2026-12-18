@@ -1,0 +1,198 @@
+{
+"Accipiter cooperii": [
+2000,
+4000
+],
+"Agelaius phoeniceus": [
+1400,
+5600
+],
+"Anas platyrhynchos": [
+1000,
+3920
+],
+"Anser albifrons": [
+800,
+1400
+],
+"Anser caerulescens": [
+880,
+2320
+],
+"Astur cooperii": [
+2000,
+4000
+],
+"Baeolophus bicolor": [
+2000,
+8000
+],
+"Bombycilla cedrorum": [
+5600,
+8000
+],
+"Branta canadensis": [
+500,
+2000
+],
+"Branta hutchinsii": [
+820,
+5600
+],
+"Bubo virginianus": [
+250,
+1000
+],
+"Buteo jamaicensis": [
+1400,
+5600
+],
+"Cardinalis cardinalis": [
+4880,
+8000
+],
+"Certhia americana": [
+5600,
+9800
+],
+"Charadrius vociferus": [
+4000,
+5280
+],
+"Colaptes auratus": [
+1400,
+4000
+],
+"Columba livia": [
+175,
+3800
+],
+"Corvus brachyrhynchos": [
+1000,
+2000
+],
+"Cyanocitta cristata": [
+1400,
+4000
+],
+"Cygnus buccinator": [
+700,
+1000
+],
+"Dryobates pubescens": [
+1960,
+8000
+],
+"Dryobates villosus": [
+2640,
+5600
+],
+"Eremophila alpestris": [
+4000,
+5600
+],
+"Falco sparverius": [
+4000,
+5600
+],
+"Haemorhous mexicanus": [
+2160,
+5280
+],
+"Haemorhous purpureus": [
+2800,
+6400
+],
+"Haliaeetus leucocephalus": [
+2000,
+4000
+],
+"Junco hyemalis": [
+1260,
+11000
+],
+"Larus delawarensis": [
+900,
+2000
+],
+"Leuconotopicus villosus": [
+2640,
+5600
+],
+"Megascops asio": [
+440,
+2000
+],
+"Melanerpes carolinus": [
+1000,
+4000
+],
+"Melospiza melodia": [
+2000,
+5600
+],
+"Passer domesticus": [
+2000,
+6560
+],
+"Poecile atricapillus": [
+3280,
+7040
+],
+"Quiscalus quiscula": [
+1000,
+8000
+],
+"Sitta canadensis": [
+2160,
+4000
+],
+"Sitta carolinensis": [
+1520,
+3760
+],
+"Spinus pinus": [
+4000,
+6080
+],
+"Spinus tristis": [
+2800,
+5600
+],
+"Spizelloides arborea": [
+4000,
+8000
+],
+"Streptopelia decaocto": [
+500,
+1000
+],
+"Strix varia": [
+500,
+4000
+],
+"Sturnus vulgaris": [
+940,
+8600
+],
+"Thryothorus ludovicianus": [
+2800,
+4000
+],
+"Turdus migratorius": [
+1760,
+7760
+],
+"Zenaida macroura": [
+500,
+5600
+],
+"Zonotrichia albicollis": [
+3040,
+5600
+],
+"Zonotrichia querula": [
+2000,
+8000
+]
+}

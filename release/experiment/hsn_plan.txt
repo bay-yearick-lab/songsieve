@@ -1,0 +1,44 @@
+SongSieve: second western survey | 17 December 2026
+
+Fixed before any HSN waveform is decoded or scored. Earlier SNE, SSW and
+Powdermill results, HSN metadata, species and annotation counts are known.
+This is a separate external evaluation of the unchanged clip selector.
+No training, tuning or regional selection based on results. No pooling
+with original tests. This is a local analysis plan, not a registry entry.
+
+Population: Clapp et al., Zenodo 7525805, all 100 ten-minute FLACs, all
+40 non-overlapping 15 s windows per file, including empty windows. Verify
+checksums, file/date sets and 32 kHz mono PCM. Process without annotation
+labels. Use original normalization, 48 kHz resampling, threshold convention,
+three-decimal scores, 0.070 tolerance, 0.25/0.5/0.8 protection, both
+participating BirdNET releases, original fallback order and mask weights.
+
+Primary: unchanged BirdNET+ V3.0.1 North America East FP32 b2. Secondary:
+repeat the full pipeline with North America West FP32 b2 (proposer AND
+first verifier), holding the mask, BirdNET v2.4 and Perch fixed. Use each
+export's own top six animal names (space in scientific name), ordered by
+unrounded maximum >=0.25, as in prospect.py. Raw audio is normalized
+original; masks use the frozen nine-candidate order. Both in-loop gates
+use the nine-slot line-removed variant in followup_plan.txt (full, 80%,
+60%, -30, 40%, -24, -18, -12, -6). Share identical candidate evaluations
+across targets/exports when possible. Keep raw scores and all selections.
+Verify score bounds for every delivered proposal and participating arm.
+
+Match exact scientific names with strictly positive time overlap, excluding
+unidentified labels. Count unique (clip, species) pairs. Perch hit = target
+top 1 in at least one window. Primary estimands: matched Perch differences
+SongSieve minus raw, stationary gate, non-stationary gate within East. Repeat
+within West. Report all contrasts and unmatched counts, both BirdNET+ counts
+at 0.8, enhanced shares, proposal coverage, and overlap of proposal sets.
+Also report matched Perch differences restricted to shared proposals,
+and omitting White-crowned Sparrow (dominant annotated species).
+
+Use all five filename dates as paired blocks, including zero contributions.
+Report chronological differences, exact two-sided date sign flips over 32
+assignments, leave-one-date-out ranges and descriptive percentile intervals
+from 10,000 date resamples (seed 7). No new significance claims. No site
+independence assumption: the archive does not identify the lake per file.
+State overlap and limits of scope including other BirdCLEF uses. Treat
+unmatched predictions as annotation-unmatched, not biological errors.
+Do not pool the two exports as independent observations. Report missing
+scores, technical changes and QC failures; do not impute missing runs.

@@ -1,0 +1,23 @@
+Supplementary coverage analysis | 17 December 2026
+
+This additional diagnostic was specified after the planned tests and
+proposal-restricted analyses, including their record-level extension. It
+is exploratory. No original endpoint, classifier or threshold changes.
+
+On all 1,440 Sapsucker Woods and 1,980 Sierra Nevada clips (including those
+with zero proposals), log all five top-1 class names from raw Perch. Check
+every archived nonmissing raw Perch flag against this complete stream.
+Report any disagreements, without changing the original analyses.
+
+Count distinct (clip, Perch label) pairs once. Match to identified
+positive-overlap annotation names using the original label lookup, direct
+then the four taxonomic aliases. Report the number of matches and unmatched
+predictions using all classes. As sensitivity, filter the predictions to
+the species annotated anywhere in each sample. This retrospective filter
+is not a deployable checklist. Neither count establishes true precision.
+For each of the three original generators, add only previously absent
+labels from retained proposals meeting both delivered criteria (Perch
+top-1 and BirdNET+ >= 0.8). Report incremental burden. Check how many
+additions represent a new label for the file and date regardless of
+whether the previous occurrence was matched, in addition to the stricter
+same-clip corroboration analysis. No cross-site pooled inference.

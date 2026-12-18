@@ -1,0 +1,588 @@
+{
+  "powdermill": {
+    "n": 429,
+    "clusters": 71,
+    "exact_08_checks": 6006,
+    "min_loss_and_subset_different": 0,
+    "arms": {
+      "combined": {
+        "masks": 167,
+        "line_only": 131,
+        "lost": 0,
+        "lost_025": 0,
+        "lost_050": 0,
+        "clips_with_loss": 0,
+        "lower_gains": 138,
+        "candidate_checks": 3494,
+        "measurable": 302,
+        "median_db": 0.0,
+        "at_least_3": 86,
+        "acoustic_sensitivity": {
+          "ge6": 71,
+          "ge10": 41,
+          "ge20": 18
+        }
+      },
+      "exact_first": {
+        "masks": 238,
+        "line_only": 115,
+        "lost": 264,
+        "lost_025": 145,
+        "lost_050": 119,
+        "clips_with_loss": 138,
+        "lower_gains": 164,
+        "candidate_checks": 3041,
+        "measurable": 302,
+        "median_db": 0.095,
+        "at_least_3": 136,
+        "acoustic_sensitivity": {
+          "ge6": 113,
+          "ge10": 68,
+          "ge20": 32
+        }
+      },
+      "common_first": {
+        "masks": 238,
+        "line_only": 95,
+        "lost": 238,
+        "lost_025": 134,
+        "lost_050": 104,
+        "clips_with_loss": 118,
+        "lower_gains": 160,
+        "candidate_checks": 3041,
+        "measurable": 302,
+        "median_db": 0.095,
+        "at_least_3": 136,
+        "acoustic_sensitivity": {
+          "ge6": 113,
+          "ge10": 68,
+          "ge20": 32
+        }
+      },
+      "min_loss": {
+        "masks": 238,
+        "line_only": 95,
+        "lost": 125,
+        "lost_025": 66,
+        "lost_050": 59,
+        "clips_with_loss": 71,
+        "lower_gains": 180,
+        "candidate_checks": 3423,
+        "measurable": 302,
+        "median_db": 0.095,
+        "at_least_3": 130,
+        "acoustic_sensitivity": {
+          "ge6": 101,
+          "ge10": 56,
+          "ge20": 23
+        }
+      },
+      "subset_min_loss": {
+        "masks": 238,
+        "line_only": 95,
+        "lost": 125,
+        "lost_025": 66,
+        "lost_050": 59,
+        "clips_with_loss": 71,
+        "lower_gains": 180,
+        "candidate_checks": 3423,
+        "measurable": 302,
+        "median_db": 0.095,
+        "at_least_3": 130,
+        "acoustic_sensitivity": {
+          "ge6": 101,
+          "ge10": 56,
+          "ge20": 23
+        }
+      }
+    },
+    "pairs": {
+      "exact_first_to_common_first": {
+        "switched": 20,
+        "measurable_switches": 16,
+        "median_paired_db_on_switches": 0.0,
+        "losses_restored": 26,
+        "newly_lost": 0,
+        "clips_with_new_losses": 0,
+        "new_lower_gains": 0,
+        "removed_lower_gains": 4,
+        "both_ge3": 136,
+        "dropped_below3": 0,
+        "newly_ge3": 0
+      },
+      "common_first_to_min_loss": {
+        "switched": 68,
+        "measurable_switches": 47,
+        "median_paired_db_on_switches": -2.5,
+        "losses_restored": 113,
+        "newly_lost": 0,
+        "clips_with_new_losses": 0,
+        "new_lower_gains": 35,
+        "removed_lower_gains": 15,
+        "both_ge3": 130,
+        "dropped_below3": 6,
+        "newly_ge3": 0,
+        "loss_reduction_pct_ci": [
+          38.58,
+          56.54
+        ],
+        "undefined_loss_draws": 0,
+        "ge3_difference_pp_ci": [
+          -3.61,
+          -0.65
+        ],
+        "clusters_fewer_losses": 36
+      },
+      "combined_to_min_loss": {
+        "switched": 71,
+        "measurable_switches": 47,
+        "median_paired_db_on_switches": 7.11,
+        "losses_restored": 0,
+        "newly_lost": 125,
+        "clips_with_new_losses": 71,
+        "new_lower_gains": 50,
+        "removed_lower_gains": 8,
+        "both_ge3": 86,
+        "dropped_below3": 0,
+        "newly_ge3": 44
+      },
+      "common_first_to_subset_min_loss": {
+        "switched": 68,
+        "measurable_switches": 47,
+        "median_paired_db_on_switches": -2.5,
+        "losses_restored": 113,
+        "newly_lost": 0,
+        "clips_with_new_losses": 0,
+        "new_lower_gains": 35,
+        "removed_lower_gains": 15,
+        "both_ge3": 130,
+        "dropped_below3": 6,
+        "newly_ge3": 0
+      }
+    }
+  },
+  "mixtures": {
+    "n": 289,
+    "clusters": 118,
+    "exact_08_checks": 4046,
+    "min_loss_and_subset_different": 0,
+    "arms": {
+      "combined": {
+        "masks": 154,
+        "line_only": 62,
+        "lost": 0,
+        "lost_025": 0,
+        "lost_050": 0,
+        "clips_with_loss": 0,
+        "lower_gains": 205,
+        "candidate_checks": 2051,
+        "measurable": 289,
+        "median_db": 0.5,
+        "at_least_3": 133,
+        "acoustic_sensitivity": {
+          "ge6": 129,
+          "ge10": 110,
+          "ge20": 78
+        }
+      },
+      "exact_first": {
+        "masks": 185,
+        "line_only": 55,
+        "lost": 71,
+        "lost_025": 40,
+        "lost_050": 31,
+        "clips_with_loss": 52,
+        "lower_gains": 240,
+        "candidate_checks": 1873,
+        "measurable": 289,
+        "median_db": 7.8,
+        "at_least_3": 159,
+        "acoustic_sensitivity": {
+          "ge6": 152,
+          "ge10": 131,
+          "ge20": 96
+        }
+      },
+      "common_first": {
+        "masks": 185,
+        "line_only": 50,
+        "lost": 66,
+        "lost_025": 37,
+        "lost_050": 29,
+        "clips_with_loss": 47,
+        "lower_gains": 237,
+        "candidate_checks": 1873,
+        "measurable": 289,
+        "median_db": 7.8,
+        "at_least_3": 159,
+        "acoustic_sensitivity": {
+          "ge6": 152,
+          "ge10": 131,
+          "ge20": 96
+        }
+      },
+      "min_loss": {
+        "masks": 185,
+        "line_only": 50,
+        "lost": 41,
+        "lost_025": 23,
+        "lost_050": 18,
+        "clips_with_loss": 31,
+        "lower_gains": 233,
+        "candidate_checks": 2020,
+        "measurable": 289,
+        "median_db": 7.4,
+        "at_least_3": 158,
+        "acoustic_sensitivity": {
+          "ge6": 150,
+          "ge10": 127,
+          "ge20": 89
+        }
+      },
+      "subset_min_loss": {
+        "masks": 185,
+        "line_only": 50,
+        "lost": 41,
+        "lost_025": 23,
+        "lost_050": 18,
+        "clips_with_loss": 31,
+        "lower_gains": 233,
+        "candidate_checks": 2020,
+        "measurable": 289,
+        "median_db": 7.4,
+        "at_least_3": 158,
+        "acoustic_sensitivity": {
+          "ge6": 150,
+          "ge10": 127,
+          "ge20": 89
+        }
+      }
+    },
+    "pairs": {
+      "exact_first_to_common_first": {
+        "switched": 5,
+        "measurable_switches": 5,
+        "median_paired_db_on_switches": -0.2,
+        "losses_restored": 5,
+        "newly_lost": 0,
+        "clips_with_new_losses": 0,
+        "new_lower_gains": 0,
+        "removed_lower_gains": 3,
+        "both_ge3": 159,
+        "dropped_below3": 0,
+        "newly_ge3": 0
+      },
+      "common_first_to_min_loss": {
+        "switched": 18,
+        "measurable_switches": 18,
+        "median_paired_db_on_switches": -17.1,
+        "losses_restored": 25,
+        "newly_lost": 0,
+        "clips_with_new_losses": 0,
+        "new_lower_gains": 6,
+        "removed_lower_gains": 10,
+        "both_ge3": 158,
+        "dropped_below3": 1,
+        "newly_ge3": 0,
+        "loss_reduction_pct_ci": [
+          23.08,
+          52.7
+        ],
+        "undefined_loss_draws": 0,
+        "ge3_difference_pp_ci": [
+          -1.06,
+          0.0
+        ],
+        "clusters_fewer_losses": 16
+      },
+      "combined_to_min_loss": {
+        "switched": 31,
+        "measurable_switches": 31,
+        "median_paired_db_on_switches": 12.1,
+        "losses_restored": 0,
+        "newly_lost": 41,
+        "clips_with_new_losses": 31,
+        "new_lower_gains": 32,
+        "removed_lower_gains": 4,
+        "both_ge3": 133,
+        "dropped_below3": 0,
+        "newly_ge3": 25
+      },
+      "common_first_to_subset_min_loss": {
+        "switched": 18,
+        "measurable_switches": 18,
+        "median_paired_db_on_switches": -17.1,
+        "losses_restored": 25,
+        "newly_lost": 0,
+        "clips_with_new_losses": 0,
+        "new_lower_gains": 6,
+        "removed_lower_gains": 10,
+        "both_ge3": 158,
+        "dropped_below3": 1,
+        "newly_ge3": 0
+      }
+    }
+  },
+  "transfer": {
+    "n": 204,
+    "clusters": 9,
+    "exact_08_checks": 2856,
+    "min_loss_and_subset_different": 0,
+    "arms": {
+      "combined": {
+        "masks": 103,
+        "line_only": 50,
+        "lost": 0,
+        "lost_025": 0,
+        "lost_050": 0,
+        "clips_with_loss": 0,
+        "lower_gains": 86,
+        "candidate_checks": 1573,
+        "measurable": 0,
+        "median_db": null,
+        "at_least_3": null,
+        "acoustic_sensitivity": null
+      },
+      "exact_first": {
+        "masks": 135,
+        "line_only": 40,
+        "lost": 129,
+        "lost_025": 82,
+        "lost_050": 47,
+        "clips_with_loss": 71,
+        "lower_gains": 111,
+        "candidate_checks": 1320,
+        "measurable": 0,
+        "median_db": null,
+        "at_least_3": null,
+        "acoustic_sensitivity": null
+      },
+      "common_first": {
+        "masks": 135,
+        "line_only": 34,
+        "lost": 123,
+        "lost_025": 78,
+        "lost_050": 45,
+        "clips_with_loss": 65,
+        "lower_gains": 111,
+        "candidate_checks": 1320,
+        "measurable": 0,
+        "median_db": null,
+        "at_least_3": null,
+        "acoustic_sensitivity": null
+      },
+      "min_loss": {
+        "masks": 135,
+        "line_only": 34,
+        "lost": 62,
+        "lost_025": 34,
+        "lost_050": 28,
+        "clips_with_loss": 32,
+        "lower_gains": 127,
+        "candidate_checks": 1541,
+        "measurable": 0,
+        "median_db": null,
+        "at_least_3": null,
+        "acoustic_sensitivity": null
+      },
+      "subset_min_loss": {
+        "masks": 135,
+        "line_only": 34,
+        "lost": 62,
+        "lost_025": 34,
+        "lost_050": 28,
+        "clips_with_loss": 32,
+        "lower_gains": 127,
+        "candidate_checks": 1541,
+        "measurable": 0,
+        "median_db": null,
+        "at_least_3": null,
+        "acoustic_sensitivity": null
+      }
+    },
+    "pairs": {
+      "exact_first_to_common_first": {
+        "switched": 6,
+        "measurable_switches": 0,
+        "median_paired_db_on_switches": null,
+        "losses_restored": 6,
+        "newly_lost": 0,
+        "clips_with_new_losses": 0,
+        "new_lower_gains": 0,
+        "removed_lower_gains": 0
+      },
+      "common_first_to_min_loss": {
+        "switched": 41,
+        "measurable_switches": 0,
+        "median_paired_db_on_switches": null,
+        "losses_restored": 61,
+        "newly_lost": 0,
+        "clips_with_new_losses": 0,
+        "new_lower_gains": 25,
+        "removed_lower_gains": 9,
+        "loss_reduction_pct_ci": [
+          38.39,
+          61.63
+        ],
+        "undefined_loss_draws": 0,
+        "ge3_difference_pp_ci": null,
+        "clusters_fewer_losses": 8
+      },
+      "combined_to_min_loss": {
+        "switched": 32,
+        "measurable_switches": 0,
+        "median_paired_db_on_switches": null,
+        "losses_restored": 0,
+        "newly_lost": 62,
+        "clips_with_new_losses": 32,
+        "new_lower_gains": 43,
+        "removed_lower_gains": 2
+      },
+      "common_first_to_subset_min_loss": {
+        "switched": 41,
+        "measurable_switches": 0,
+        "median_paired_db_on_switches": null,
+        "losses_restored": 61,
+        "newly_lost": 0,
+        "clips_with_new_losses": 0,
+        "new_lower_gains": 25,
+        "removed_lower_gains": 9
+      }
+    }
+  },
+  "triggers": {
+    "n": 39,
+    "clusters": 8,
+    "exact_08_checks": 546,
+    "min_loss_and_subset_different": 0,
+    "arms": {
+      "combined": {
+        "masks": 15,
+        "line_only": 10,
+        "lost": 0,
+        "lost_025": 0,
+        "lost_050": 0,
+        "clips_with_loss": 0,
+        "lower_gains": 7,
+        "candidate_checks": 350,
+        "measurable": 0,
+        "median_db": null,
+        "at_least_3": null,
+        "acoustic_sensitivity": null
+      },
+      "exact_first": {
+        "masks": 22,
+        "line_only": 6,
+        "lost": 31,
+        "lost_025": 18,
+        "lost_050": 13,
+        "clips_with_loss": 14,
+        "lower_gains": 18,
+        "candidate_checks": 295,
+        "measurable": 0,
+        "median_db": null,
+        "at_least_3": null,
+        "acoustic_sensitivity": null
+      },
+      "common_first": {
+        "masks": 22,
+        "line_only": 5,
+        "lost": 30,
+        "lost_025": 17,
+        "lost_050": 13,
+        "clips_with_loss": 13,
+        "lower_gains": 18,
+        "candidate_checks": 295,
+        "measurable": 0,
+        "median_db": null,
+        "at_least_3": null,
+        "acoustic_sensitivity": null
+      },
+      "min_loss": {
+        "masks": 22,
+        "line_only": 5,
+        "lost": 15,
+        "lost_025": 6,
+        "lost_050": 9,
+        "clips_with_loss": 7,
+        "lower_gains": 16,
+        "candidate_checks": 343,
+        "measurable": 0,
+        "median_db": null,
+        "at_least_3": null,
+        "acoustic_sensitivity": null
+      },
+      "subset_min_loss": {
+        "masks": 22,
+        "line_only": 5,
+        "lost": 15,
+        "lost_025": 6,
+        "lost_050": 9,
+        "clips_with_loss": 7,
+        "lower_gains": 16,
+        "candidate_checks": 343,
+        "measurable": 0,
+        "median_db": null,
+        "at_least_3": null,
+        "acoustic_sensitivity": null
+      }
+    },
+    "pairs": {
+      "exact_first_to_common_first": {
+        "switched": 1,
+        "measurable_switches": 0,
+        "median_paired_db_on_switches": null,
+        "losses_restored": 1,
+        "newly_lost": 0,
+        "clips_with_new_losses": 0,
+        "new_lower_gains": 0,
+        "removed_lower_gains": 0
+      },
+      "common_first_to_min_loss": {
+        "switched": 8,
+        "measurable_switches": 0,
+        "median_paired_db_on_switches": null,
+        "losses_restored": 15,
+        "newly_lost": 0,
+        "clips_with_new_losses": 0,
+        "new_lower_gains": 1,
+        "removed_lower_gains": 3,
+        "loss_reduction_pct_ci": [
+          26.47,
+          70.0
+        ],
+        "undefined_loss_draws": 0,
+        "ge3_difference_pp_ci": null,
+        "clusters_fewer_losses": 6
+      },
+      "combined_to_min_loss": {
+        "switched": 7,
+        "measurable_switches": 0,
+        "median_paired_db_on_switches": null,
+        "losses_restored": 0,
+        "newly_lost": 15,
+        "clips_with_new_losses": 7,
+        "new_lower_gains": 9,
+        "removed_lower_gains": 0
+      },
+      "common_first_to_subset_min_loss": {
+        "switched": 8,
+        "measurable_switches": 0,
+        "median_paired_db_on_switches": null,
+        "losses_restored": 15,
+        "newly_lost": 0,
+        "clips_with_new_losses": 0,
+        "new_lower_gains": 1,
+        "removed_lower_gains": 3
+      }
+    }
+  },
+  "sha256": {
+    "results/ext/cand_win_ext.json": "ae8e4b6092ba9f896f89d95021a31c0871d98eaf6af3d2c9a7c2898ba140f049",
+    "results/ext/clips_ext.json": "bf69224a8bcc2f06a0a6c30cf781a54780f57b804549df6735c175032e544089",
+    "results/gen/cand_win_bench.json": "b3ba87d118dc086076ba7bc80890af147bf6c6389eb4abc56790bb473c72fc10",
+    "analysis/outputs/leaked_segs.json": "967fcb0f22ab9409b73be4f5ffdc65b1d8780770ea2eb29acecd897d52b6ead2",
+    "release/experiment/timing.json": "f707942ef3ae4aed73a565c217dcbb6c1b13bd2ddcec040640c4127a1d8872a5",
+    "expected/grid.json": "ca6848c8a10f990acbd3ffde09e49ee8c9b9a935c52c05a2b014d97d4a3f184b"
+  }
+}

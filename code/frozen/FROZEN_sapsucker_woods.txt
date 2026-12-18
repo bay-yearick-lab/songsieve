@@ -1,0 +1,17 @@
+Plan record for the frozen Sapsucker Woods evaluation (16 December 2026).
+Frozen at 2026-12-16 19:24:14 CST, before any window of the corpus was processed.
+hclean2.py has two off-by-default options (SONGSIEVE_CODEC, SONGSIEVE_GUARD);
+with both unset (as in this run) behaviour is identical to the final clip rule.
+
+AMENDMENT 2026-12-16 19:36:06 CST, after 51 of 1,440 windows: prospect.py
+ssw_audio() falls back to the FFmpeg FLAC decoder (PyAV) when libsndfile fails.
+Reason: libsndfile stops part-way through 5 of the 24 published files (SSW_084,
+SSW_125, SSW_145, SSW_146, SSW_219), which are byte-identical to the Zenodo
+archive (CRC-32 checked). FFmpeg decodes all 24 completely with no errors and
+gives samples identical to libsndfile on every span libsndfile can read (whole
+of SSW_071; first 99 s of SSW_145; first 79 s of SSW_219). No change to the
+system, the window sample or the analysis.
+
+NOTE 2026-12-16 20:50:09 CST: the frozen selection module used in this run is
+archived as code/frozen/hclean2.py; checksums for the released files are listed
+in SHA256SUMS.

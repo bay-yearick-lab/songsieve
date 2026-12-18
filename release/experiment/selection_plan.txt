@@ -1,0 +1,22 @@
+SongSieve | timing refinement | 17 December 2026
+
+Exploratory model extension after inspecting the original clip, window
+and exact-grid results. Do not retrain on field outcomes or replace the
+frozen selector in any prior comparison. Evaluate both Powdermill and
+duplicate-screened mixtures with the original eligibility rule.
+
+Start from the first clip-accepted mask output. If none passes, keep
+the original fallback. At threshold 0.8 mark every verifier/window
+whose binary decision differs from the original. Consider later mask
+outputs passing the clip bounds, but only when their changed set is a
+subset of that first set. Minimize its size and break ties by original
+order. Stop on a zero. Never use annotations, acoustic endpoints or
+Perch in selection. This differs from the exact rule: enhancement
+coverage is kept fixed, not the time sequence.
+
+Report changes (losses and gains separately), number of excerpts
+improved, enhancement coverage, medians on the original acoustic
+endpoints, Perch top-1 and scoring effort. Paired file/source resampling
+(10,000 draws, seed 7) for the percentage reduction in changed decisions.
+Include both samples regardless of direction. Restrict interpretation to
+the two development sets; these are not fresh tests of generalization.

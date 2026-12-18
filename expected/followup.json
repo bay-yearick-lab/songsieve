@@ -1,0 +1,444 @@
+{
+  "ssw": {
+    "comparisons": {
+      "nr_stat": {
+        "original": {
+          "difference": 61,
+          "ci": [
+            25.0,
+            106.0
+          ]
+        },
+        "raw": {
+          "checks": 3903,
+          "enhanced": 2522,
+          "matched": 1069,
+          "unmatched": 341,
+          "v1": 429,
+          "v1_unmatched": 61,
+          "difference": 60,
+          "ci": [
+            22.0,
+            104.0
+          ],
+          "dates": {
+            "dates": 12,
+            "ahead": 11,
+            "behind": 0,
+            "tied": 1,
+            "per_date": {
+              "20170401": 0,
+              "20170408": 7,
+              "20170415": 19,
+              "20170429": 6,
+              "20170506": 9,
+              "20170513": 1,
+              "20170520": 3,
+              "20170603": 5,
+              "20170610": 3,
+              "20170617": 1,
+              "20170701": 2,
+              "20170708": 4
+            },
+            "signflip_p": 0.0009765625,
+            "signflip_exact": true,
+            "smallest_possible_p": 0.00048828125,
+            "leave_one_date_out": [
+              41,
+              60
+            ]
+          },
+          "changed": 2008
+        },
+        "line": {
+          "checks": 3903,
+          "enhanced": 2528,
+          "matched": 1068,
+          "unmatched": 342,
+          "v1": 429,
+          "v1_unmatched": 61,
+          "difference": 61,
+          "ci": [
+            24.0,
+            105.0
+          ],
+          "dates": {
+            "dates": 12,
+            "ahead": 11,
+            "behind": 0,
+            "tied": 1,
+            "per_date": {
+              "20170401": 0,
+              "20170408": 7,
+              "20170415": 19,
+              "20170429": 6,
+              "20170506": 9,
+              "20170513": 2,
+              "20170520": 3,
+              "20170603": 5,
+              "20170610": 3,
+              "20170617": 1,
+              "20170701": 2,
+              "20170708": 4
+            },
+            "signflip_p": 0.0009765625,
+            "signflip_exact": true,
+            "smallest_possible_p": 0.00048828125,
+            "leave_one_date_out": [
+              42,
+              61
+            ]
+          },
+          "changed": 29
+        }
+      },
+      "nr_ns": {
+        "original": {
+          "difference": 85,
+          "ci": [
+            47.0,
+            127.0
+          ]
+        },
+        "raw": {
+          "checks": 3903,
+          "enhanced": 2520,
+          "matched": 1076,
+          "unmatched": 353,
+          "v1": 426,
+          "v1_unmatched": 63,
+          "difference": 53,
+          "ci": [
+            21.0,
+            87.0
+          ],
+          "dates": {
+            "dates": 12,
+            "ahead": 10,
+            "behind": 0,
+            "tied": 2,
+            "per_date": {
+              "20170401": 0,
+              "20170408": 7,
+              "20170415": 16,
+              "20170429": 4,
+              "20170506": 8,
+              "20170513": 1,
+              "20170520": 1,
+              "20170603": 2,
+              "20170610": 6,
+              "20170617": 5,
+              "20170701": 0,
+              "20170708": 3
+            },
+            "signflip_p": 0.001953125,
+            "signflip_exact": true,
+            "smallest_possible_p": 0.00048828125,
+            "leave_one_date_out": [
+              37,
+              53
+            ]
+          },
+          "changed": 2102
+        },
+        "line": {
+          "checks": 3903,
+          "enhanced": 2532,
+          "matched": 1076,
+          "unmatched": 352,
+          "v1": 426,
+          "v1_unmatched": 63,
+          "difference": 53,
+          "ci": [
+            21.0,
+            87.0
+          ],
+          "dates": {
+            "dates": 12,
+            "ahead": 10,
+            "behind": 0,
+            "tied": 2,
+            "per_date": {
+              "20170401": 0,
+              "20170408": 7,
+              "20170415": 16,
+              "20170429": 4,
+              "20170506": 8,
+              "20170513": 1,
+              "20170520": 1,
+              "20170603": 2,
+              "20170610": 6,
+              "20170617": 5,
+              "20170701": 0,
+              "20170708": 3
+            },
+            "signflip_p": 0.001953125,
+            "signflip_exact": true,
+            "smallest_possible_p": 0.00048828125,
+            "leave_one_date_out": [
+              37,
+              53
+            ]
+          },
+          "changed": 32
+        }
+      }
+    },
+    "stream": {
+      "audited": 2857,
+      "differences": [],
+      "matched": 1118,
+      "unmatched": 2719,
+      "checklist_unmatched": 756,
+      "additions": {
+        "SongSieve": {
+          "matched": 8,
+          "unmatched": 0,
+          "novel": {
+            "f": [
+              0,
+              0
+            ],
+            "day": [
+              0,
+              0
+            ]
+          }
+        },
+        "nr_stat": {
+          "matched": 11,
+          "unmatched": 0,
+          "novel": {
+            "f": [
+              1,
+              0
+            ],
+            "day": [
+              1,
+              0
+            ]
+          }
+        },
+        "nr_ns": {
+          "matched": 6,
+          "unmatched": 1,
+          "novel": {
+            "f": [
+              1,
+              1
+            ],
+            "day": [
+              1,
+              1
+            ]
+          }
+        }
+      }
+    }
+  },
+  "sne": {
+    "comparisons": {
+      "nr_stat": {
+        "original": {
+          "difference": 10,
+          "ci": [
+            -16.0,
+            35.0
+          ]
+        },
+        "raw": {
+          "checks": 4722,
+          "enhanced": 2403,
+          "matched": 1407,
+          "unmatched": 251,
+          "v1": 769,
+          "v1_unmatched": 88,
+          "difference": -9,
+          "ci": [
+            -36.0,
+            17.0
+          ],
+          "dates": {
+            "dates": 4,
+            "ahead": 1,
+            "behind": 3,
+            "tied": 0,
+            "per_date": {
+              "20180509": 2,
+              "20180510": -1,
+              "20180523": -6,
+              "20180529": -4
+            },
+            "signflip_p": 0.375,
+            "signflip_exact": true,
+            "smallest_possible_p": 0.125,
+            "leave_one_date_out": [
+              -11,
+              -3
+            ]
+          },
+          "changed": 2090
+        },
+        "line": {
+          "checks": 4722,
+          "enhanced": 2403,
+          "matched": 1408,
+          "unmatched": 251,
+          "v1": 769,
+          "v1_unmatched": 88,
+          "difference": -10,
+          "ci": [
+            -38.0,
+            16.024999999999636
+          ],
+          "dates": {
+            "dates": 4,
+            "ahead": 1,
+            "behind": 2,
+            "tied": 1,
+            "per_date": {
+              "20180509": 1,
+              "20180510": 0,
+              "20180523": -7,
+              "20180529": -4
+            },
+            "signflip_p": 0.5,
+            "signflip_exact": true,
+            "smallest_possible_p": 0.125,
+            "leave_one_date_out": [
+              -11,
+              -3
+            ]
+          },
+          "changed": 22
+        }
+      },
+      "nr_ns": {
+        "original": {
+          "difference": 52,
+          "ci": [
+            18.0,
+            90.0
+          ]
+        },
+        "raw": {
+          "checks": 4722,
+          "enhanced": 2454,
+          "matched": 1400,
+          "unmatched": 256,
+          "v1": 773,
+          "v1_unmatched": 91,
+          "difference": -2,
+          "ci": [
+            -27.0,
+            24.0
+          ],
+          "dates": {
+            "dates": 4,
+            "ahead": 1,
+            "behind": 2,
+            "tied": 1,
+            "per_date": {
+              "20180509": 12,
+              "20180510": 0,
+              "20180523": -8,
+              "20180529": -6
+            },
+            "signflip_p": 1.0,
+            "signflip_exact": true,
+            "smallest_possible_p": 0.125,
+            "leave_one_date_out": [
+              -14,
+              6
+            ]
+          },
+          "changed": 2165
+        },
+        "line": {
+          "checks": 4722,
+          "enhanced": 2455,
+          "matched": 1400,
+          "unmatched": 257,
+          "v1": 773,
+          "v1_unmatched": 91,
+          "difference": -2,
+          "ci": [
+            -27.0,
+            24.0
+          ],
+          "dates": {
+            "dates": 4,
+            "ahead": 1,
+            "behind": 2,
+            "tied": 1,
+            "per_date": {
+              "20180509": 12,
+              "20180510": 0,
+              "20180523": -8,
+              "20180529": -6
+            },
+            "signflip_p": 1.0,
+            "signflip_exact": true,
+            "smallest_possible_p": 0.125,
+            "leave_one_date_out": [
+              -14,
+              6
+            ]
+          },
+          "changed": 18
+        }
+      }
+    },
+    "stream": {
+      "audited": 3899,
+      "differences": [],
+      "matched": 1791,
+      "unmatched": 3656,
+      "checklist_unmatched": 747,
+      "additions": {
+        "SongSieve": {
+          "matched": 25,
+          "unmatched": 4,
+          "novel": {
+            "f": [
+              0,
+              0
+            ],
+            "day": [
+              0,
+              0
+            ]
+          }
+        },
+        "nr_stat": {
+          "matched": 12,
+          "unmatched": 4,
+          "novel": {
+            "f": [
+              0,
+              0
+            ],
+            "day": [
+              0,
+              0
+            ]
+          }
+        },
+        "nr_ns": {
+          "matched": 14,
+          "unmatched": 3,
+          "novel": {
+            "f": [
+              0,
+              0
+            ],
+            "day": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    }
+  }
+}

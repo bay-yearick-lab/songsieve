@@ -1,0 +1,672 @@
+{
+  "transfer": {
+    "dates": {
+      "20170225": {
+        "screened": 49,
+        "eligible": 24,
+        "improved": 0,
+        "clip": 3,
+        "refine": 3
+      },
+      "20170304": {
+        "screened": 119,
+        "eligible": 24,
+        "improved": 1,
+        "clip": 7,
+        "refine": 5
+      },
+      "20170311": {
+        "screened": 65,
+        "eligible": 24,
+        "improved": 2,
+        "clip": 5,
+        "refine": 1
+      },
+      "20170318": {
+        "screened": 136,
+        "eligible": 12,
+        "improved": 0,
+        "clip": 0,
+        "refine": 0
+      },
+      "20170325": {
+        "screened": 42,
+        "eligible": 24,
+        "improved": 3,
+        "clip": 12,
+        "refine": 6
+      },
+      "20170722": {
+        "screened": 26,
+        "eligible": 24,
+        "improved": 10,
+        "clip": 33,
+        "refine": 2
+      },
+      "20170805": {
+        "screened": 46,
+        "eligible": 24,
+        "improved": 4,
+        "clip": 24,
+        "refine": 18
+      },
+      "20170819": {
+        "screened": 29,
+        "eligible": 24,
+        "improved": 3,
+        "clip": 13,
+        "refine": 9
+      },
+      "20170826": {
+        "screened": 41,
+        "eligible": 24,
+        "improved": 0,
+        "clip": 1,
+        "refine": 1
+      }
+    },
+    "rules": {
+      "clip": {
+        "lost": 47,
+        "gained": 51,
+        "enhanced": 155,
+        "scored": 1117
+      },
+      "refine": {
+        "lost": 10,
+        "gained": 35,
+        "enhanced": 155,
+        "scored": 1300
+      },
+      "positive": {
+        "lost": 0,
+        "gained": 57,
+        "enhanced": 119,
+        "scored": 1483
+      },
+      "lock_08": {
+        "lost": 0,
+        "gained": 0,
+        "enhanced": 103,
+        "scored": 1573
+      },
+      "lock_all": {
+        "lost": 0,
+        "gained": 0,
+        "enhanced": 68,
+        "scored": 1767
+      },
+      "exact_only": {
+        "lost": 0,
+        "gained": 0,
+        "enhanced": 135,
+        "scored": 1320
+      }
+    },
+    "trigger_subset": {
+      "clips": 39,
+      "clip": 71,
+      "refine": 23,
+      "mask": 34
+    },
+    "undefined": 0,
+    "reduction_ci": [
+      26.313632441760138,
+      80.48780487804878
+    ]
+  },
+  "powdermill": {
+    "excerpts": 429,
+    "files": 71,
+    "positive": 238,
+    "rules": {
+      "clip": {
+        "enhanced": 335,
+        "positive_enhanced": 194,
+        "coverage_ci": [
+          72.27488151658767,
+          83.36891785055461
+        ],
+        "background_n": 302,
+        "median_db": 7.555,
+        "perch": 214,
+        "scored": 2220,
+        "edits": 456,
+        "lost_gained": [
+          [
+            [
+              60,
+              30
+            ],
+            [
+              73,
+              57
+            ],
+            [
+              26,
+              66
+            ]
+          ],
+          [
+            [
+              309,
+              61
+            ],
+            [
+              319,
+              61
+            ],
+            [
+              305,
+              59
+            ]
+          ]
+        ]
+      },
+      "refine": {
+        "enhanced": 335,
+        "positive_enhanced": 194,
+        "coverage_ci": [
+          72.27488151658767,
+          83.36891785055461
+        ],
+        "background_n": 302,
+        "median_db": 6.575,
+        "perch": 208,
+        "scored": 2944,
+        "edits": 195,
+        "lost_gained": [
+          [
+            [
+              54,
+              32
+            ],
+            [
+              62,
+              60
+            ],
+            [
+              7,
+              24
+            ]
+          ],
+          [
+            [
+              200,
+              64
+            ],
+            [
+              192,
+              63
+            ],
+            [
+              132,
+              32
+            ]
+          ]
+        ]
+      },
+      "positive": {
+        "enhanced": 203,
+        "positive_enhanced": 95,
+        "coverage_ci": [
+          41.1235430011551,
+          53.46534653465347
+        ],
+        "background_n": 302,
+        "median_db": 0.01,
+        "perch": 203,
+        "scored": 3317,
+        "edits": 87,
+        "lost_gained": [
+          [
+            [
+              0,
+              22
+            ],
+            [
+              0,
+              48
+            ],
+            [
+              0,
+              37
+            ]
+          ],
+          [
+            [
+              0,
+              50
+            ],
+            [
+              0,
+              50
+            ],
+            [
+              0,
+              50
+            ]
+          ]
+        ]
+      },
+      "lock_08": {
+        "enhanced": 167,
+        "positive_enhanced": 66,
+        "coverage_ci": [
+          33.33333333333333,
+          44.307005609761944
+        ],
+        "background_n": 302,
+        "median_db": 0.0,
+        "perch": 199,
+        "scored": 3494,
+        "edits": 0,
+        "lost_gained": [
+          [
+            [
+              0,
+              22
+            ],
+            [
+              0,
+              43
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              39
+            ],
+            [
+              0,
+              34
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      "lock_all": {
+        "enhanced": 120,
+        "positive_enhanced": 51,
+        "coverage_ci": [
+          23.290968602630926,
+          32.54719506282574
+        ],
+        "background_n": 302,
+        "median_db": 0.0,
+        "perch": 195,
+        "scored": 3741,
+        "edits": 0,
+        "lost_gained": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      "exact_only": {
+        "enhanced": 238,
+        "positive_enhanced": 105,
+        "coverage_ci": [
+          49.42188130125017,
+          60.95243259993803
+        ],
+        "background_n": 302,
+        "median_db": 0.095,
+        "perch": 203,
+        "scored": 3041,
+        "edits": 0,
+        "lost_gained": [
+          [
+            [
+              45,
+              28
+            ],
+            [
+              49,
+              45
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              100,
+              48
+            ],
+            [
+              70,
+              43
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ]
+      }
+    },
+    "improved": 125,
+    "affected_db": {
+      "n": 80,
+      "clip": 17.310000000000002,
+      "refine": 8.61,
+      "paired_change": -8.17,
+      "at_least_3": 70
+    },
+    "reduction_ci": [
+      50.21360759493671,
+      63.61834811529933
+    ]
+  },
+  "mixtures": {
+    "excerpts": 289,
+    "files": 118,
+    "positive": 240,
+    "rules": {
+      "clip": {
+        "enhanced": 278,
+        "positive_enhanced": 230,
+        "coverage_ci": [
+          93.93912337662337,
+          98.25174825174825
+        ],
+        "background_n": 289,
+        "median_db": 49.8,
+        "perch": 263,
+        "scored": 695,
+        "edits": 368,
+        "lost_gained": [
+          [
+            [
+              40,
+              18
+            ],
+            [
+              47,
+              25
+            ],
+            [
+              68,
+              59
+            ]
+          ],
+          [
+            [
+              23,
+              165
+            ],
+            [
+              19,
+              201
+            ],
+            [
+              7,
+              234
+            ]
+          ]
+        ]
+      },
+      "refine": {
+        "enhanced": 278,
+        "positive_enhanced": 230,
+        "coverage_ci": [
+          93.93912337662337,
+          98.25174825174825
+        ],
+        "background_n": 289,
+        "median_db": 22.6,
+        "perch": 268,
+        "scored": 1780,
+        "edits": 127,
+        "lost_gained": [
+          [
+            [
+              28,
+              14
+            ],
+            [
+              33,
+              27
+            ],
+            [
+              17,
+              25
+            ]
+          ],
+          [
+            [
+              23,
+              138
+            ],
+            [
+              12,
+              164
+            ],
+            [
+              1,
+              84
+            ]
+          ]
+        ]
+      },
+      "positive": {
+        "enhanced": 242,
+        "positive_enhanced": 201,
+        "coverage_ci": [
+          78.78787878787878,
+          88.23529411764706
+        ],
+        "background_n": 289,
+        "median_db": 26.3,
+        "perch": 266,
+        "scored": 1173,
+        "edits": 274,
+        "lost_gained": [
+          [
+            [
+              0,
+              19
+            ],
+            [
+              0,
+              28
+            ],
+            [
+              0,
+              62
+            ]
+          ],
+          [
+            [
+              0,
+              142
+            ],
+            [
+              0,
+              166
+            ],
+            [
+              0,
+              212
+            ]
+          ]
+        ]
+      },
+      "lock_08": {
+        "enhanced": 154,
+        "positive_enhanced": 125,
+        "coverage_ci": [
+          47.22222222222222,
+          59.32203389830508
+        ],
+        "background_n": 289,
+        "median_db": 0.5,
+        "perch": 269,
+        "scored": 2051,
+        "edits": 0,
+        "lost_gained": [
+          [
+            [
+              0,
+              12
+            ],
+            [
+              0,
+              22
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              85
+            ],
+            [
+              0,
+              86
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      "lock_all": {
+        "enhanced": 88,
+        "positive_enhanced": 74,
+        "coverage_ci": [
+          24.315068493150687,
+          36.73505444580659
+        ],
+        "background_n": 289,
+        "median_db": 0.2,
+        "perch": 268,
+        "scored": 2464,
+        "edits": 0,
+        "lost_gained": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      "exact_only": {
+        "enhanced": 185,
+        "positive_enhanced": 146,
+        "coverage_ci": [
+          58.24915824915825,
+          69.61163906945332
+        ],
+        "background_n": 289,
+        "median_db": 7.8,
+        "perch": 269,
+        "scored": 1873,
+        "edits": 0,
+        "lost_gained": [
+          [
+            [
+              21,
+              13
+            ],
+            [
+              23,
+              22
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              19,
+              103
+            ],
+            [
+              8,
+              102
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ]
+      }
+    },
+    "improved": 153,
+    "affected_db": {
+      "n": 153,
+      "clip": 63.4,
+      "refine": 18.8,
+      "paired_change": -36.7,
+      "at_least_3": 133
+    },
+    "reduction_ci": [
+      59.89159891598916,
+      70.80127802220825
+    ]
+  }
+}

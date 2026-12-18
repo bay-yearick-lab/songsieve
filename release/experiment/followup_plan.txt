@@ -1,0 +1,45 @@
+SongSieve | matched-budget follow-up | 2026-12-17, 17:19 UTC
+
+Status: analysis specified after the original Sapsucker Woods and Sierra
+Nevada results were known, before new comparator inference. Not a new
+independent validation sample or a replacement for the frozen tests.
+
+Universe: retain every original BirdNET+ proposal in the two held-out
+samples (2,669 and 2,581). No new threshold tuning, proposals or exclusions.
+Use frozen, rounded reference scores, the original participating verifiers,
+and the earliest waveform clearing both retention and the 0.070 score bound.
+Use archived SongSieve outputs, unchanged. Same two final fallbacks.
+
+Comparator: for each stationary and non-stationary noisereduce gate, use
+full, 80%, 60%, full plus -30 dB, 40%, then full plus -24, -18, -12 and
+-6 dB, with the line-removed input as add-back. This matches nine slots
+and the add-back source; it does not equate transformation strength or cost.
+For an intermediate control, insert only the three reduced strengths in
+the original six-slot gates, retaining their original raw add-back. Use
+archived first-passing decisions when all earlier candidates are unchanged.
+Compare the nine-slot raw arm with six-slot raw to isolate the change in
+candidate options, then nine-slot line versus nine-slot raw for add-back.
+Do not label the joint effect as due to candidate count alone.
+
+Primary follow-up summaries: paired difference in annotation-matched Perch
+top-1 detections, SongSieve minus each nine-slot line gate in each sample.
+Show all four, unadjusted 95% paired percentile file intervals (10,000
+draws, seed 7, files with no proposal retained), plus sign flips by date
+and leave-one-date-out ranges. Treat as exploratory estimation, not a
+second chance to reject the original null hypotheses. Report unmatched
+counts, delivered enhancement fraction, BirdNET+ at 0.8 and constraint
+audit. Report how many selections change in each intermediate comparison.
+
+Quality control: verify public input files and model hashes, confirm CUDA
+execution, check original raw and fixed scores against archived decisions
+before scaling. Retain identical original candidates and scores wherever
+available. Log numeric disagreements, missing inputs or plan changes;
+never replace missing runs with simulated or estimated predictions.
+
+Independent monitoring analysis: for the retained raw Perch stream, tally
+novel matched species-by-file and species-by-date records after adding only
+new two-stage confirmations. De-duplicate against ALL annotated raw Perch
+hits in the same file/date, including those outside the BirdNET universe.
+Do not infer unrestricted unmatched records. Report all three datasets and
+all three generators. No claim of occupancy, independent individuals or
+statistical significance.

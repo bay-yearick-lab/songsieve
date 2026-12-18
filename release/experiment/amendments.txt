@@ -1,0 +1,15 @@
+17 December 2026 | quality-control notes
+
+1. Acquisition: retain absolute Zip64 directory offsets when fetching selected
+members from the Sapsucker Woods archive. Member checksums are verified before
+processing.
+
+2. Unrestricted-stream export: build the Perch v2 class vocabulary directly
+from the ordered 14,795-line label file without splitting non-bird class names.
+All 150 proposed species index mappings were verified unchanged, and the final
+export agreed with every non-missing raw flag (6,756 checks).
+
+3. New-date timing study: executed from the public archive on all 17 files
+under Python 3.12.3, NumPy 2.2.6, SciPy 1.15.3 and ONNX Runtime 1.23.2 (CPU
+provider). The original field comparison and trained mask weights are unchanged;
+timing refinement affects only waveform selection from the existing candidates.

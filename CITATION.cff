@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below."
+title: "SongSieve: code, trained mask and paired scores for detection-preserving enhancement of bird vocalizations"
+authors:
+  - family-names: Bay
+    given-names: "Yong Yi"
+  - family-names: Yearick
+    given-names: "Kathleen A."
+license:
+  - MIT
+  - CC-BY-4.0
+  - CC-BY-NC-SA-4.0
+version: 1.0.0
+date-released: 2026-12-17
+repository-code: "https://github.com/bay-yearick-lab/songsieve"
+keywords:
+  - passive-acoustic-monitoring
+  - bioacoustics
+  - birdnet
+  - bioacoustic-foundation-model
+  - noise-reduction
+  - edge-computing
+preferred-citation:
+  type: article
+  title: "SongSieve: Bioacoustic foundation models in the loop for detection-preserving enhancement of bird vocalizations"
+  authors:
+    - family-names: Bay
+      given-names: "Yong Yi"
+    - family-names: Yearick
+      given-names: "Kathleen A."
+  year: 2026
+  journal: "Ecological Informatics"
+  notes: "Submitted"

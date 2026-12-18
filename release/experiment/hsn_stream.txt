@@ -1,0 +1,13 @@
+Exploratory deployment check, after HSN primary results (17 Dec 2026).
+The planned paired comparisons are unchanged. All three generators
+returned fewer matched Perch detections than raw audio at these lakes.
+We therefore also apply the existing keep-raw workflow from the earlier
+surveys here. Proposal-restricted incremental counts have been examined.
+Export all five original Perch winners on every complete clip, including
+those with no proposals. Require agreement with every available raw flag.
+Compare retaining that entire stream plus new confirmations (target top-1
+on the delivered waveform and BirdNET+ >= 0.8) for each generator. Count
+additional matched/unmatched pairs and file/date additions corroborated
+within a clip against the full raw stream, not only eligible proposals.
+This is a retrospective application of the existing workflow, not part
+of the pre-specified recognition endpoints. No new model or tuning.

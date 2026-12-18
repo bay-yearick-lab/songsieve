@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Written by the replay and figure scripts
+release/replay/outputs/
+
+# Scratch directories used by the optional inference runs in README.txt
+timing-run/
+field-run/
+hsn-run/
+
+# OS metadata
+.DS_Store
+Thumbs.db

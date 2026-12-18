@@ -1,0 +1,22 @@
+Pre-run implementation check (17 December 2026)
+Before HSN inference, on the previously published Powdermill example only,
+GPU rendering of the mask produced BirdNET v2.4 = 0.664 rather than 0.663
+on S3. A direct device comparison localized this to the mask backend.
+Use the CPU mask as in the portable renderer, CPU BirdNET v2.4, CUDA
+BirdNET+ and Perch, TF32 off. Require exact reproduction of all 11
+archived example score triples (raw, nine mask candidates, line removal).
+The ordered label files have 846 East and 847 West entries. HSN applies
+the acceptance rule to the normalized float64 waveform as in the portable
+renderer; scores are not carried across a separate storage conversion.
+
+Amendment 1, after header and sample count audit, before ANY HSN scoring.
+The original hsn_frozen.sha256 digest before this amendment was
+64ebb53a57b290e82bc8a0ec24e7e967b63394bbde6504b51f7bc4ea80d6543c.
+The nominal ten-minute duration is not exact: 82 recordings have 19,200,000
+samples, 17 have 19,104,086 and one has 19,072,171 at 32 kHz. Use every
+complete nonoverlapping window from sample 0 without padding, stretching
+or shifting; retain all files and all dates. This gives 3,982 windows,
+16 h 35 min 30 s. Record the full sample counts for score replay. As
+specified, only strictly positive annotation overlap enters a match;
+zero-duration boxes do not create events. No change to the models,
+comparators, outcomes or inference. hsn_plan.txt is retained verbatim.

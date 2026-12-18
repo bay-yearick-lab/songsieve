@@ -1,0 +1,71 @@
+SongSieve: licenses for data and model files
+Copyright (c) 2026 Yong Yi Bay and Kathleen A. Yearick
+
+The MIT License in LICENSE covers the source code (all *.py files). The files
+below are covered by the licenses listed here instead.
+
+1. Trained mask: CC BY-NC-SA 4.0
+
+   model/sep_h.onnx
+   model/profiles.json
+
+   Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+   https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+   The mask was fitted on, and the species profiles were computed from,
+   iNaturalist recordings listed in
+   release/submission/supplementary_data_S1_recordings.csv (columns
+   fitting_audio and profile_input). Of the 739 recordings with either flag
+   set, 205 are licensed CC BY-NC or CC BY-NC-SA and 12 CC BY-SA, so the
+   trained mask is not offered for commercial use, and adaptations must be
+   shared under the same terms. The license, recordist and attribution of
+   each recording are given in that file.
+
+2. Data, derived scores and documentation: CC BY 4.0
+
+   All other files that are not source code, including results/,
+   analysis/outputs/, expected/, release/experiment/ (except *.py),
+   model/needs.json, notes/, code/frozen/*.txt, README.txt, SHA256SUMS
+   and release/submission/supplementary_data_S1_recordings.csv.
+
+   Creative Commons Attribution 4.0 International
+   https://creativecommons.org/licenses/by/4.0/
+
+   The derived scores and overlap durations come from these annotated
+   soundscape data sets. Reuse must also credit the original data sets:
+
+   - Powdermill: Chronister, L.M., Rhinehart, T.A., Place, A., Kitzes, J.
+     (2021). https://doi.org/10.5061/dryad.d2547d81z. CC0 1.0.
+     Files: results/ext/, analysis/outputs/win_replay.json.
+   - Sapsucker Woods: Kahl, S., Charif, R., Klinck, H. (2022).
+     https://doi.org/10.5281/zenodo.7079380. CC BY 4.0.
+     Files: results/ext2/, release/experiment/timing.json, timing_files.txt.
+   - Sierra Nevada (Western United States): Kahl, S., Wood, C.M., Chaon, P.,
+     Peery, M.Z., Klinck, H. (2022). https://doi.org/10.5281/zenodo.7050014.
+     CC BY 4.0. Files: results/ext3/.
+   - Sapsucker Woods and Sierra Nevada together:
+     release/experiment/calibration.jsonl, gate.json, stream.json.
+   - High Sierra lakes: Clapp, M., Kahl, S., Meyer, E., McKenna, M.,
+     Klinck, H., Patricelli, G. (2023). https://doi.org/10.5281/zenodo.7525805.
+     CC BY 4.0. Files: release/experiment/hsn.json, hsn_stream.json.
+
+   Scores on the controlled mixtures (results/gen/,
+   release/experiment/table2.csv) were computed on mixtures of the
+   iNaturalist recordings listed in supplementary_data_S1_recordings.csv;
+   no mixture audio is included.
+
+   CC BY 4.0 requires credit to the creators, a link to the license and an
+   indication of any changes. The changes are described in README.txt
+   (section "Data and provenance") and in the Supplementary Methods.
+
+3. Third-party files kept under their original terms
+
+   - release/replay/powdermill_0010.wav: unprocessed 15-s excerpt of the
+     Powdermill data set (Chronister et al. 2021), CC0 1.0.
+   - model/v3_labels.txt: label list of BirdNET+ V3.0 (model files 3.0.1),
+     Apache License 2.0.
+   - release/experiment/perch_labels.txt: subset of the Perch v2 label list,
+     Apache License 2.0.
+
+   No classifier weights, field audio other than the excerpt above,
+   iNaturalist audio or residential recordings are included.

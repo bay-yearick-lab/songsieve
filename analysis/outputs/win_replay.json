@@ -1,0 +1,256 @@
+{
+ "ext": {
+  "clip": {
+   "settings": {
+    "S1": 120,
+    "hum": 54,
+    "S1_floor-30": 44,
+    "plain": 40,
+    "S1_floor-24": 33,
+    "S1_floor-12": 31,
+    "S2": 31,
+    "S3": 28,
+    "S1_floor-6": 28,
+    "S1_floor-18": 20
+   },
+   "enhanced": 335,
+   "line_removed": 54,
+   "unprocessed": 40,
+   "background_db_median": 7.6,
+   "background_db_median_enhanced": 12.0,
+   "perch": {
+    "before": 195,
+    "kept": 176,
+    "gained": 38
+   },
+   "conf_clip_0.25": {
+    "before": 429,
+    "kept": 429,
+    "gained": 0
+   },
+   "win3_0.25": {
+    "before": 1312,
+    "kept": 1252,
+    "gained": 30
+   },
+   "conf_clip_0.5": {
+    "before": 344,
+    "kept": 344,
+    "gained": 16
+   },
+   "win3_0.5": {
+    "before": 970,
+    "kept": 897,
+    "gained": 57
+   },
+   "conf_clip_0.8": {
+    "before": 80,
+    "kept": 80,
+    "gained": 35
+   },
+   "win3_0.8": {
+    "before": 148,
+    "kept": 122,
+    "gained": 66
+   },
+   "conf24_clip_0.25": {
+    "before": 340,
+    "kept": 340,
+    "gained": 6
+   },
+   "win24_0.25": {
+    "before": 1512,
+    "kept": 1203,
+    "gained": 61
+   },
+   "conf24_clip_0.5": {
+    "before": 296,
+    "kept": 296,
+    "gained": 10
+   },
+   "win24_0.5": {
+    "before": 1160,
+    "kept": 841,
+    "gained": 61
+   },
+   "conf24_clip_0.8": {
+    "before": 231,
+    "kept": 231,
+    "gained": 13
+   },
+   "win24_0.8": {
+    "before": 764,
+    "kept": 459,
+    "gained": 59
+   }
+  },
+  "window": {
+   "settings": {
+    "hum": 114,
+    "plain": 112,
+    "S1": 38,
+    "S1_floor-6": 37,
+    "S1_floor-12": 28,
+    "S1_floor-18": 28,
+    "S3": 22,
+    "S1_floor-24": 17,
+    "S2": 17,
+    "S1_floor-30": 16
+   },
+   "enhanced": 203,
+   "line_removed": 114,
+   "unprocessed": 112,
+   "background_db_median": 0.0,
+   "background_db_median_enhanced": 8.3,
+   "perch": {
+    "before": 195,
+    "kept": 185,
+    "gained": 18
+   },
+   "conf_clip_0.25": {
+    "before": 429,
+    "kept": 429,
+    "gained": 0
+   },
+   "win3_0.25": {
+    "before": 1312,
+    "kept": 1312,
+    "gained": 22
+   },
+   "conf_clip_0.5": {
+    "before": 344,
+    "kept": 344,
+    "gained": 17
+   },
+   "win3_0.5": {
+    "before": 970,
+    "kept": 970,
+    "gained": 48
+   },
+   "conf_clip_0.8": {
+    "before": 80,
+    "kept": 80,
+    "gained": 21
+   },
+   "win3_0.8": {
+    "before": 148,
+    "kept": 148,
+    "gained": 37
+   },
+   "conf24_clip_0.25": {
+    "before": 340,
+    "kept": 340,
+    "gained": 5
+   },
+   "win24_0.25": {
+    "before": 1512,
+    "kept": 1512,
+    "gained": 50
+   },
+   "conf24_clip_0.5": {
+    "before": 296,
+    "kept": 296,
+    "gained": 7
+   },
+   "win24_0.5": {
+    "before": 1160,
+    "kept": 1160,
+    "gained": 50
+   },
+   "conf24_clip_0.8": {
+    "before": 231,
+    "kept": 231,
+    "gained": 10
+   },
+   "win24_0.8": {
+    "before": 764,
+    "kept": 764,
+    "gained": 50
+   }
+  },
+  "window+": {
+   "settings": {
+    "plain": 130,
+    "hum": 124,
+    "S1_floor-6": 35,
+    "S1_floor-12": 29,
+    "S1": 28,
+    "S1_floor-18": 26,
+    "S3": 18,
+    "S2": 17,
+    "S1_floor-30": 13,
+    "S1_floor-24": 9
+   },
+   "enhanced": 175,
+   "line_removed": 124,
+   "unprocessed": 130,
+   "background_db_median": 0.0,
+   "background_db_median_enhanced": 7.8,
+   "perch": {
+    "before": 195,
+    "kept": 186,
+    "gained": 17
+   },
+   "conf_clip_0.25": {
+    "before": 429,
+    "kept": 429,
+    "gained": 0
+   },
+   "win3_0.25": {
+    "before": 1312,
+    "kept": 1312,
+    "gained": 21
+   },
+   "conf_clip_0.5": {
+    "before": 344,
+    "kept": 344,
+    "gained": 18
+   },
+   "win3_0.5": {
+    "before": 970,
+    "kept": 970,
+    "gained": 48
+   },
+   "conf_clip_0.8": {
+    "before": 80,
+    "kept": 80,
+    "gained": 20
+   },
+   "win3_0.8": {
+    "before": 148,
+    "kept": 148,
+    "gained": 33
+   },
+   "conf24_clip_0.25": {
+    "before": 340,
+    "kept": 340,
+    "gained": 6
+   },
+   "win24_0.25": {
+    "before": 1512,
+    "kept": 1512,
+    "gained": 42
+   },
+   "conf24_clip_0.5": {
+    "before": 296,
+    "kept": 296,
+    "gained": 6
+   },
+   "win24_0.5": {
+    "before": 1160,
+    "kept": 1160,
+    "gained": 45
+   },
+   "conf24_clip_0.8": {
+    "before": 231,
+    "kept": 231,
+    "gained": 10
+   },
+   "win24_0.8": {
+    "before": 764,
+    "kept": 764,
+    "gained": 50
+   }
+  }
+ }
+}

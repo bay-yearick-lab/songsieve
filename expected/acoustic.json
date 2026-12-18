@@ -1,0 +1,415 @@
+{
+  "ledger": {
+    "fitting_audio": {
+      "n": 560,
+      "species": 129,
+      "overlap": []
+    },
+    "profile_input": {
+      "n": 739,
+      "species": 133,
+      "overlap": [
+        "291590176_1535704"
+      ]
+    },
+    "pool": 911,
+    "shared": [
+      "291590176_1535704",
+      "406063766_2185653"
+    ],
+    "retained": 4
+  },
+  "excluded": [
+    109,
+    198,
+    199
+  ],
+  "full": {
+    "SongSieve:fixed": {
+      "n": 289,
+      "sources": 118,
+      "outputs": 289,
+      "passed": 190,
+      "gain_db": 7.24,
+      "change_db": -4.53,
+      "suppression_db": 74.6,
+      "verified": 107,
+      "yield_pct": 37.0,
+      "historical": {
+        "gain_db": 7.24,
+        "change_db": -4.53,
+        "verified": 107
+      }
+    },
+    "SongSieve:loop": {
+      "n": 289,
+      "sources": 118,
+      "outputs": 278,
+      "passed": 289,
+      "gain_db": 6.58,
+      "change_db": -3.93,
+      "suppression_db": 49.8,
+      "verified": 152,
+      "yield_pct": 52.6,
+      "historical": {
+        "gain_db": 6.58,
+        "change_db": -3.93,
+        "verified": 152
+      }
+    },
+    "nr_stat:fixed": {
+      "n": 289,
+      "sources": 118,
+      "outputs": 289,
+      "passed": 182,
+      "gain_db": 9.15,
+      "change_db": -4.95,
+      "suppression_db": 23.5,
+      "verified": 120,
+      "yield_pct": 41.5,
+      "historical": {
+        "gain_db": 9.15,
+        "change_db": -4.95,
+        "verified": 120
+      }
+    },
+    "nr_stat:loop": {
+      "n": 289,
+      "sources": 118,
+      "outputs": 267,
+      "passed": 289,
+      "gain_db": 7.74,
+      "change_db": -3.55,
+      "suppression_db": 20.6,
+      "verified": 169,
+      "yield_pct": 58.5,
+      "historical": {
+        "gain_db": 7.74,
+        "change_db": -3.55,
+        "verified": 169
+      }
+    },
+    "nr_ns:fixed": {
+      "n": 289,
+      "sources": 118,
+      "outputs": 289,
+      "passed": 135,
+      "gain_db": 12.61,
+      "change_db": -8.27,
+      "suppression_db": 17.6,
+      "verified": 58,
+      "yield_pct": 20.1,
+      "historical": {
+        "gain_db": 12.61,
+        "change_db": -8.27,
+        "verified": 58
+      }
+    },
+    "nr_ns:loop": {
+      "n": 289,
+      "sources": 118,
+      "outputs": 264,
+      "passed": 289,
+      "gain_db": 10.03,
+      "change_db": -6.31,
+      "suppression_db": 12.2,
+      "verified": 102,
+      "yield_pct": 35.3,
+      "historical": {
+        "gain_db": 10.03,
+        "change_db": -6.31,
+        "verified": 102
+      }
+    },
+    "specsub:fixed": {
+      "n": 289,
+      "sources": 118,
+      "outputs": 289,
+      "passed": 216,
+      "gain_db": 1.17,
+      "change_db": -0.33,
+      "suppression_db": 3.8,
+      "verified": 11,
+      "yield_pct": 3.8,
+      "historical": {
+        "gain_db": 1.17,
+        "change_db": -0.33,
+        "verified": 11
+      }
+    },
+    "specsub:loop": {
+      "n": 289,
+      "sources": 118,
+      "outputs": 252,
+      "passed": 289,
+      "gain_db": 0.91,
+      "change_db": -0.2,
+      "suppression_db": 3.7,
+      "verified": 12,
+      "yield_pct": 4.2,
+      "historical": {
+        "gain_db": 0.91,
+        "change_db": -0.2,
+        "verified": 12
+      }
+    },
+    "biodenoising:fixed": {
+      "n": 289,
+      "sources": 118,
+      "outputs": 289,
+      "passed": 128,
+      "gain_db": 7.13,
+      "change_db": -2.52,
+      "suppression_db": 17.8,
+      "verified": 98,
+      "yield_pct": 33.9,
+      "historical": {
+        "gain_db": 7.13,
+        "change_db": -2.52,
+        "verified": 98
+      }
+    },
+    "biodenoising:loop": {
+      "n": 289,
+      "sources": 118,
+      "outputs": 217,
+      "passed": 289,
+      "gain_db": 4.54,
+      "change_db": -0.64,
+      "suppression_db": 7.7,
+      "verified": 149,
+      "yield_pct": 51.6,
+      "historical": {
+        "gain_db": 4.54,
+        "change_db": -0.64,
+        "verified": 149
+      }
+    },
+    "mixit4_best:fixed": {
+      "n": 289,
+      "sources": 118,
+      "outputs": 289,
+      "passed": 188,
+      "gain_db": 8.21,
+      "change_db": -2.74,
+      "suppression_db": 20.3,
+      "verified": 126,
+      "yield_pct": 43.6,
+      "historical": {
+        "gain_db": 8.21,
+        "change_db": -2.74,
+        "verified": 126
+      }
+    },
+    "mixit4_best:loop": {
+      "n": 289,
+      "sources": 118,
+      "outputs": 250,
+      "passed": 289,
+      "gain_db": 6.17,
+      "change_db": -1.57,
+      "suppression_db": 16.0,
+      "verified": 148,
+      "yield_pct": 51.2,
+      "historical": {
+        "gain_db": 6.17,
+        "change_db": -1.57,
+        "verified": 148
+      }
+    }
+  },
+  "restricted": {
+    "SongSieve:fixed": {
+      "n": 286,
+      "sources": 116,
+      "outputs": 286,
+      "passed": 187,
+      "gain_db": 7.27,
+      "change_db": -4.525,
+      "suppression_db": 76.7,
+      "verified": 106,
+      "yield_pct": 37.1,
+      "historical": {
+        "gain_db": 7.27,
+        "change_db": -4.525,
+        "verified": 106
+      }
+    },
+    "SongSieve:loop": {
+      "n": 286,
+      "sources": 116,
+      "outputs": 275,
+      "passed": 286,
+      "gain_db": 6.575,
+      "change_db": -3.9000000000000004,
+      "suppression_db": 50.0,
+      "verified": 151,
+      "yield_pct": 52.8,
+      "historical": {
+        "gain_db": 6.575,
+        "change_db": -3.9000000000000004,
+        "verified": 151
+      }
+    },
+    "nr_stat:fixed": {
+      "n": 286,
+      "sources": 116,
+      "outputs": 286,
+      "passed": 182,
+      "gain_db": 9.17,
+      "change_db": -4.9350000000000005,
+      "suppression_db": 23.5,
+      "verified": 120,
+      "yield_pct": 42.0,
+      "historical": {
+        "gain_db": 9.17,
+        "change_db": -4.9350000000000005,
+        "verified": 120
+      }
+    },
+    "nr_stat:loop": {
+      "n": 286,
+      "sources": 116,
+      "outputs": 264,
+      "passed": 286,
+      "gain_db": 7.745,
+      "change_db": -3.425,
+      "suppression_db": 20.7,
+      "verified": 169,
+      "yield_pct": 59.1,
+      "historical": {
+        "gain_db": 7.745,
+        "change_db": -3.425,
+        "verified": 169
+      }
+    },
+    "nr_ns:fixed": {
+      "n": 286,
+      "sources": 116,
+      "outputs": 286,
+      "passed": 135,
+      "gain_db": 12.645,
+      "change_db": -8.165,
+      "suppression_db": 17.7,
+      "verified": 58,
+      "yield_pct": 20.3,
+      "historical": {
+        "gain_db": 12.645,
+        "change_db": -8.165,
+        "verified": 58
+      }
+    },
+    "nr_ns:loop": {
+      "n": 286,
+      "sources": 116,
+      "outputs": 262,
+      "passed": 286,
+      "gain_db": 10.105,
+      "change_db": -6.3,
+      "suppression_db": 12.55,
+      "verified": 102,
+      "yield_pct": 35.7,
+      "historical": {
+        "gain_db": 10.105,
+        "change_db": -6.3,
+        "verified": 102
+      }
+    },
+    "specsub:fixed": {
+      "n": 286,
+      "sources": 116,
+      "outputs": 286,
+      "passed": 214,
+      "gain_db": 1.18,
+      "change_db": -0.33,
+      "suppression_db": 3.8,
+      "verified": 11,
+      "yield_pct": 3.8,
+      "historical": {
+        "gain_db": 1.18,
+        "change_db": -0.33,
+        "verified": 11
+      }
+    },
+    "specsub:loop": {
+      "n": 286,
+      "sources": 116,
+      "outputs": 250,
+      "passed": 286,
+      "gain_db": 0.91,
+      "change_db": -0.2,
+      "suppression_db": 3.7,
+      "verified": 12,
+      "yield_pct": 4.2,
+      "historical": {
+        "gain_db": 0.91,
+        "change_db": -0.2,
+        "verified": 12
+      }
+    },
+    "biodenoising:fixed": {
+      "n": 286,
+      "sources": 116,
+      "outputs": 286,
+      "passed": 128,
+      "gain_db": 7.15,
+      "change_db": -2.455,
+      "suppression_db": 17.95,
+      "verified": 98,
+      "yield_pct": 34.3,
+      "historical": {
+        "gain_db": 7.15,
+        "change_db": -2.455,
+        "verified": 98
+      }
+    },
+    "biodenoising:loop": {
+      "n": 286,
+      "sources": 116,
+      "outputs": 214,
+      "passed": 286,
+      "gain_db": 4.575,
+      "change_db": -0.61,
+      "suppression_db": 7.8,
+      "verified": 149,
+      "yield_pct": 52.1,
+      "historical": {
+        "gain_db": 4.575,
+        "change_db": -0.61,
+        "verified": 149
+      }
+    },
+    "mixit4_best:fixed": {
+      "n": 286,
+      "sources": 116,
+      "outputs": 286,
+      "passed": 188,
+      "gain_db": 8.385,
+      "change_db": -2.69,
+      "suppression_db": 20.45,
+      "verified": 126,
+      "yield_pct": 44.1,
+      "historical": {
+        "gain_db": 8.385,
+        "change_db": -2.69,
+        "verified": 126
+      }
+    },
+    "mixit4_best:loop": {
+      "n": 286,
+      "sources": 116,
+      "outputs": 247,
+      "passed": 286,
+      "gain_db": 6.215,
+      "change_db": -1.55,
+      "suppression_db": 16.45,
+      "verified": 148,
+      "yield_pct": 51.7,
+      "historical": {
+        "gain_db": 6.215,
+        "change_db": -1.55,
+        "verified": 148
+      }
+    }
+  }
+}

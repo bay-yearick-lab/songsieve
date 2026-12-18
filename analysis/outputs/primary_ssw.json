@@ -1,0 +1,32 @@
+{
+ "raw_threshold": 0.78,
+ "endpoints": {
+  "1: verifier 1 >= 0.8, matched change": {
+   "observed": 83,
+   "ci": [
+    42.0,
+    131.0
+   ],
+   "p_boot": 0.0,
+   "p_holm": 0.0
+  },
+  "2: Perch v2 top-1, matched net change": {
+   "observed": 54,
+   "ci": [
+    6.0,
+    116.02499999999964
+   ],
+   "p_boot": 0.0234,
+   "p_holm": 0.0468
+  },
+  "3: SongSieve >= 0.8 minus raw threshold at equal count, matched": {
+   "observed": -1,
+   "ci": [
+    -28.0,
+    24.0
+   ],
+   "p_boot": 0.9908,
+   "p_holm": 0.9908
+  }
+ }
+}
