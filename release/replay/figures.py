@@ -29,7 +29,7 @@ BLUE, RED, DARK, GRAY = "#14588B", "#B4472B", "#202F3A", "#536572"
 LIGHT = "#CED8DE"
 plt.rcParams.update(
     {
-        "font.family": "Liberation Sans",
+        "font.family": "Liberation Serif",
         "font.size": 9,
         "pdf.fonttype": 42,
         "axes.linewidth": 0.55,
@@ -46,12 +46,12 @@ plt.rcParams.update(
         "xtick.major.width": 0.55,
         "ytick.major.width": 0.55,
         "mathtext.fontset": "custom",
-        "mathtext.rm": "Liberation Sans",
-        "mathtext.sf": "Liberation Sans",
-        "mathtext.it": "Liberation Sans:italic",
-        "mathtext.bf": "Liberation Sans:bold",
-        "mathtext.bfit": "Liberation Sans:italic:bold",
-        "mathtext.cal": "Liberation Sans",
+        "mathtext.rm": "Liberation Serif",
+        "mathtext.sf": "Liberation Serif",
+        "mathtext.it": "Liberation Serif:italic",
+        "mathtext.bf": "Liberation Serif:bold",
+        "mathtext.bfit": "Liberation Serif:italic:bold",
+        "mathtext.cal": "Liberation Serif",
         "mathtext.tt": "Liberation Mono",
         "mathtext.fallback": None,
         "axes.axisbelow": True,
@@ -540,7 +540,7 @@ def field_supplement():
     )
     label(1, 181, "(c)  Perch matches by date, SongSieve minus each comparator", 10, bold=True)
     for j, ds in enumerate(("ssw", "sne")):
-        a = axes(26 + 302 * j, 199, 283 if j == 0 else 132, 101)
+        a = axes(26 + 302 * j, 199, 274 if j == 0 else 132, 101)
         props, wins, _ = field.load(ds)
         dates = sorted({w["day"] for w in wins})
         for k, i in enumerate([0, 2, 3]):

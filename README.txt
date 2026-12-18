@@ -3,6 +3,8 @@ Yong Yi Bay and Kathleen A. Yearick
 
 Extract the ZIP and run from its root. Tested with Python 3.14 and uv.
 No audio, classifier downloads, cloud account or GPU needed for score replay.
+Licenses: code (*.py) MIT, see LICENSE; trained mask CC BY-NC-SA 4.0 and
+data, scores and documentation CC BY 4.0, see LICENSE-DATA.
 
   shasum -a 256 -c SHA256SUMS
   uv run --no-project --python 3.14 --with numpy==2.5.5 python -B release/replay/run.py
@@ -81,18 +83,19 @@ Optional: regenerate Figures 1, 4–7, S1 and Audio S1–S4 after score replay (
 
   uv run --no-project --python 3.14 --with numpy==2.5.5 --with scipy==1.18.1 --with onnxruntime==1.32.0 --with matplotlib==3.11.2 python -B release/replay/figures.py
 
-To draw the graphical abstract and Figures 2 and 3, run the same command with
-artwork.py in place of figures.py. Use Liberation Sans and Liberation Serif
-fonts for matching typography. Both scripts use the public Powdermill excerpt,
-the included mask model and archived window scores for selection. Figure 2
-shows the line-removed spectrogram (48 dB below the displayed peak) and
-mask for the same time and frequency bins as the graphical abstract below.
-The image pair uses the original bins without Gaussian smoothing.
-Figure 3 shows the first four candidates and the archived clip scores.
-Figures 4 and S1 use the paired field scores. Figure 5 uses acoustic.json,
-the intervals in Table 2 and the additional yields in the coverage table.
-Figure 6 uses grid.json. Figure 7 uses counts from the component experiment
-in Supplementary Table S13. The script computes the Wilson intervals.
+To draw the graphical abstract and Figures 2 and 3, run the same command
+with artwork.py in place of figures.py. Install the Liberation Serif and
+Liberation Mono fonts (TrueType) for matching typography. Both scripts use
+the public Powdermill excerpt, the included mask model and archived window
+scores for selection. Figure 2 shows the line-removed spectrogram (48 dB
+below the displayed peak) and mask for the same time and frequency bins as
+the graphical abstract below. The image pair uses the original bins
+without Gaussian smoothing. Figure 3 shows the first four candidates and
+the archived clip scores. Figures 4 and S1 use the paired field scores.
+Figure 5 uses acoustic.json, the intervals in Table 2 and the additional
+yields in the coverage table. Figure 6 uses grid.json. Figure 7 uses
+counts from the component experiment in Supplementary Table S13. The
+script computes the Wilson intervals.
 
 Audio S1–S4 use the same excerpt as Figure 1. The script resamples the
 44.1 kHz mono recording to 48 kHz, removes the mean and applies the
@@ -102,8 +105,9 @@ original, the strongest mask candidate (S1 in Figure 3), clip selection
 The output WAV files use 24-bit PCM with no additional level adjustment.
 
 The graphical abstract shows 1.1–4.1 s of Powdermill excerpt 10. Upper and
-lower ridges show the original and the positive-window output (F-18), with
-low frequencies nearest the middle. Both use STFT bins 34–78 and frames
+lower ridges show the original and the clip-rule output (F-30), whose
+BirdNET+ and BirdNET v2.4 scores it prints, with low frequencies nearest
+the middle. Both use STFT bins 34–78 and frames
 207–768. Heights use dB relative to the original spectral peak, smoothed
 for display by a Gaussian (SD 0.85 bins, 2.6 frames), then mapped using
 max(0, (dB + 50)/45)^1.7. The contour map shows the shared mask (SD 0.9
@@ -143,8 +147,13 @@ Use the original ordered export for inference, not this reduced file.
 
 The original plans in code/frozen and notes and the frozen Python files
 are provenance records. Their historical paths are not replay instructions.
+notes/freeze_records holds the freeze records verbatim and the original
+files byte for byte, as hashed at freeze (sha256sum -c SHA256_at_freeze).
+The code/ copies differ from them only in comments, paths and names.
 code/hum.py is the line remover; code/hx/hclean.py implements the mask;
-code/frozen/hclean2.py is the frozen selector. The original
+code/frozen/hclean2.py is the frozen selector; code/atten_check.py is the
+STFT-consistency check, with its result in analysis/outputs/atten_check.json.
+The original
 prospect scripts document field inference, including the recorded decoder
 amendment. They require the original paths, audio and external classifiers.
 For separate acquisition, see Supplementary Methods and:

@@ -1,0 +1,16 @@
+ddd83b5b386124ee3095fc258345e1894e7df00f3f3713d508ea9534b2821535  hx/hclean2.py
+38fe0430ebdb14384ee4ba73b5916262ae1c0a42ab87a81bcde186c29f915777  hx/hclean.py
+249155e6e6be2eec4f96e5f6c12523ccd3a66388dc4f5f6f4ee60a27dde12398  ../app/hum.py
+89c37c89cf57e9f53ad3b38085869145edf14bc1a28db7e67e2bc1272e245cd9  ../models/sep_h.onnx
+8da6eb9f047ffeca29a7c68ffdc05ea5766f9795e5eb75dd8aaaccca9bc758cb  ../models/v3.onnx
+cdc7db0529420f8d99c268916cbfd55b36a550136cb3675a61e67cc8e2c64f4b  prospect.py
+frozen at 2026-12-16 19:24:14 CST, before any window of the second corpus was processed. hclean2.py has two off-by-default options (SONGSIEVE_CODEC, 18:55; SONGSIEVE_GUARD, 19:15); with both unset (as in this run) behaviour is identical to the 18:39 final rule.
+AMENDMENT 2026-12-16 19:36:06 CST, after 51 of 1,440 windows: prospect.py ssw_audio() falls back to the FFmpeg FLAC decoder (PyAV) when
+libsndfile fails. Reason: libsndfile stops part-way through 5 of the 24 published files (SSW_084, SSW_125, SSW_145, SSW_146, SSW_219), which
+are byte-identical to the Zenodo archive (CRC-32 checked). FFmpeg decodes all 24 completely with no errors and gives samples identical to
+libsndfile on every span libsndfile can read (whole of SSW_071; first 99 s of SSW_145; first 79 s of SSW_219). No change to the system,
+the window sample or the analysis. New prospect.py sha256: e2da3f159f9a2d784a40f32f141991be3fafc25bbcd550dfa453569f7362133c
+NOTE 2026-12-16 20:50:09 CST, after the run finished (1,440 windows, 20:49): hx/hclean2.py now hashes d4c9f4b088ac9f94...
+because at ~19:56 three lines inside the off-by-default SONGSIEVE_GUARD=window branch were changed (window scores compared in
+integer thousandths). The run used the default clip mode (SONGSIEVE_GUARD unset), so the change cannot affect it; workers had
+also imported the module at 19:41. The frozen file (sha256 ddd83b5b...) is archived as ext2/hclean2_frozen_ddd83b5b.py; diff = those 3 lines.

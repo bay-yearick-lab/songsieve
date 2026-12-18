@@ -1,0 +1,43 @@
+THIRD-CORPUS PLAN, written 2026-12-17 07:09:57 CST BEFORE any audio of this corpus was decoded or processed (the zip is still downloading).
+Corpus: Kahl et al. 2022, "A collection of fully-annotated soundscape recordings from the Western United States"
+(Zenodo 7050014, CC BY 4.0; Sierra Nevada, California): 33 one-hour files, 4 recording dates. Never used for
+development, tuning, model selection or any earlier analysis.
+
+System: frozen SongSieve exactly as for Sapsucker Woods (hclean2.py sha256 ddd83b5b..., archived ext2/hclean2_frozen_ddd83b5b.py;
+the only later change is inside the off-by-default SONGSIEVE_GUARD branch, unset here), hclean.py, hum.py, sep_h.onnx,
+v3.onnx with the hashes below. Defaults: SONGSIEVE_CODEC and SONGSIEVE_GUARD unset.
+Window sample: every file; a seeded random 60 of its consecutive 15-s windows (seed "sne"+filename), as for SSW.
+Proposals: BirdNET+ V3.0 on the unprocessed window, animal labels >= 0.25, at most 6 (prospect.py, unchanged logic).
+Arms: unprocessed; SongSieve (prospect.py); stationary and non-stationary gating inside the identical rule (prospect_gen.py).
+Matching: a proposal is annotation-matched if its species has an annotation box overlapping the window (as before).
+
+PRIMARY ENDPOINTS (pre-specified; Holm over P1-P3, alpha 0.05):
+ P1  Perch v2 annotation-matched top-1 detections, paired difference SongSieve minus stationary gating (in-loop).
+ P2  the same, SongSieve minus non-stationary gating.
+ P3  Perch v2 annotation-matched net change, SongSieve minus unprocessed.
+ Inference unit: the file (33 clusters). Test: two-sided paired file-cluster bootstrap (10,000 replicates, seed 7)
+ and file-level sign-flip test (exact or 200,000 Monte Carlo); the bootstrap p is the primary p, the sign-flip p is
+ reported beside it. With 4 dates the smallest exact date-level p is 0.125, so date-level results are descriptive
+ (number of dates ahead / behind) and leave-one-date-out ranges are reported.
+GUARANTEE CHECK (deterministic, not a test): BirdNET+ V3.0 and BirdNET v2.4 protected detections lost by SongSieve
+ and by each in-loop gating arm at 0.25 / 0.5 / 0.8 (expected 0 by construction).
+SECONDARY (reported whatever their direction):
+ S1 BirdNET+ V3.0 >= 0.8 annotation-matched and unmatched detections, all arms; the raw-threshold comparator at equal
+    unmatched count, and the 0.78 raw threshold transported from the other two corpora without adjustment.
+ S2 presence-level outcomes: matched and unmatched species-by-file records at 0.8 (V1) and Perch top-1, all arms.
+ S3 newly promoted precision; unmatched detections per hour; bird-only (frogs/insects/mammals excluded) sensitivity.
+ S4 per-species concentration of the Perch change (top-3 share).
+Statistics script to be written against the SSW outputs' format before the SNE outputs exist; it may not be changed
+after the SNE results are seen except to fix a bug, which is logged here with time and diff.
+Hashes at freeze:
+d4c9f4b088ac9f9430d14ddec4f12c8a315f2db7112d8e2d58bc6885133b6bc7  hx/hclean2.py
+ddd83b5b386124ee3095fc258345e1894e7df00f3f3713d508ea9534b2821535  ext2/hclean2_frozen_ddd83b5b.py
+38fe0430ebdb14384ee4ba73b5916262ae1c0a42ab87a81bcde186c29f915777  hx/hclean.py
+249155e6e6be2eec4f96e5f6c12523ccd3a66388dc4f5f6f4ee60a27dde12398  ../app/hum.py
+89c37c89cf57e9f53ad3b38085869145edf14bc1a28db7e67e2bc1272e245cd9  ../models/sep_h.onnx
+8da6eb9f047ffeca29a7c68ffdc05ea5766f9795e5eb75dd8aaaccca9bc758cb  ../models/v3.onnx
+d7c0fefb420ab8882e2a6eb90b0f947fae0112fa330dea24ab22ebf94f59199a  prospect.py
+684ce34ccbd81bb1c988054795ad489220afa09a6bc5063b73ac698d7806e743  prospect_gen.py
+statistics script frozen: 2026-12-17 07:21:54 CST  sha256 e827c96752e4fd0c723f45a4a2d6430eb98191b6bb6a2f617f7802ad754bda31  paper/figures/src/sne_stats.py (written against the SSW/Powdermill output format before prospect_sne.json and prospect_gen_sne.json existed; validated on ssw and pm, reproducing primary_ssw.py, r4_gen_field.py and fig2_field.py; run as: uv run -q --no-project --with numpy python -I ../paper/figures/src/sne_stats.py sne -> paper/figures/r6_stats_sne.json/.txt)
+
+NOTE 2026-12-17 08:20:18 CST, written while the run is in progress and BEFORE any SNE output was opened or summarised: coverage facts of the frozen system on this corpus (descriptive, no change to system, sample or analysis). The frozen BirdNET+ V3.0 export outputs 846 eastern-North-American classes (models/v3_labels.txt); 39 of the 56 annotated SNE species (13,851 of 20,147 boxes, 68.7%) are in it, so western species such as Poecile gambeli, Empidonax oberholseri/difficilis, Cyanocitta stelleri, Setophaga occidentalis and Oreortyx pictus cannot be proposed. 22 of those 39 species have a SongSieve species profile (models/profiles.json); the others take the frozen unknown-species path. The corpus is therefore also an out-of-region transfer test of the unchanged system. Endpoints are unaffected in definition (they are over proposals).

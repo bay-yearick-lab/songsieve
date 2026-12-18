@@ -20,14 +20,14 @@ ink = "#162938"
 mpl.rcParams.update(
     {
         "pdf.fonttype": 42,
-        "font.family": "Liberation Sans",
+        "font.family": "Liberation Serif",
         "mathtext.fontset": "custom",
-        "mathtext.rm": "Liberation Sans",
-        "mathtext.sf": "Liberation Sans",
-        "mathtext.it": "Liberation Sans:italic",
-        "mathtext.bf": "Liberation Sans:bold",
-        "mathtext.bfit": "Liberation Sans:italic:bold",
-        "mathtext.cal": "Liberation Sans",
+        "mathtext.rm": "Liberation Serif",
+        "mathtext.sf": "Liberation Serif",
+        "mathtext.it": "Liberation Serif:italic",
+        "mathtext.bf": "Liberation Serif:bold",
+        "mathtext.bfit": "Liberation Serif:italic:bold",
+        "mathtext.cal": "Liberation Serif",
         "mathtext.tt": "Liberation Mono",
         "mathtext.fallback": None,
         "lines.solid_capstyle": "butt",
@@ -72,11 +72,11 @@ def sheet(width, height, inches):
 BAND = np.s_[34:79, 207:769]
 
 
-def peaks(ax, d, base, depth, height, sign, palette):
+def peaks(ax, d, base, depth, height, sign, palette, x0=54, x1=494):
     # Interpolate along frequency only, retaining the frame grid.
     field = zoom(d, (1.4, 1), order=3)
     n, t = field.shape
-    x = np.linspace(54, 494, t)
+    x = np.linspace(x0, x1, t)
     cmap = LinearSegmentedColormap.from_list("crest", palette)
     for i in reversed(range(n)):
         q = i / (n - 1)
@@ -91,63 +91,84 @@ def peaks(ax, d, base, depth, height, sign, palette):
 
 
 def graphical_abstract(outputs, gains):
-    (_, raw), _, (_, verified) = outputs
+    """Field audio passes through the species mask; the clip-rule output (F-30) hangs below."""
+    (_, raw), (chosen, verified), _ = outputs
     spectra = [np.abs(mask.stft(s)).T for s in (raw, verified)]
     peak = spectra[0].max()
     fig, ax, label, _ = sheet(500, 200, 5.2)
+    scale = 72 * 5.2 / 500
+    x0, x1 = 120, 484
+    second = (x1 - x0) / 3.0  # the band spans 1.10-4.10 s
     colors = ["#12304b", "#0c5472", "#0b9693", "#c48a3c", "#c74315", "#792338"]
     for s, orient, base in [(spectra[0], 1, 74), (spectra[1], -1, 117)]:
         band = 20 * np.log10(np.maximum(s[BAND] / peak, 1e-8))
         z = gaussian_filter(band, (0.85, 2.6))
         z = np.maximum(0, (z + 50) / 45) ** 1.7
-        peaks(ax, z, base, 30, 41, orient, colors)
-    gain = gains.T[BAND]
+        peaks(ax, z, base, 28, 38, orient, colors, x0, x1)
+    gain = gaussian_filter(gains.T[BAND], (0.9, 2.6))
     nf, nt = gain.shape
-    gain = gaussian_filter(gain, (0.9, 2.6))
+    grid = np.linspace(x0, x1, nt), np.linspace(114, 77, nf)
     ax.contourf(
-        np.linspace(54, 494, nt),
-        np.linspace(114, 77, nf),
+        *grid,
         gain,
         levels=np.linspace(0.05, 1, 24),
         cmap=LinearSegmentedColormap.from_list("m", ["#eaf2f1", "#79bab6", "#146d81", "#142f48"]),
         zorder=101,
     )
-    ax.contour(
-        np.linspace(54, 494, nt),
-        np.linspace(114, 77, nf),
-        gain,
-        levels=np.linspace(0.05, 0.95, 10),
-        colors="white",
-        linewidths=0.28,
-        zorder=102,
-    )
-    for yy, s, c in [
-        (55, "Field\naudio", ink),
-        (96, "Species\nmask", blue),
-        (135, "Verified\naudio", ink),
+    ax.contour(*grid, gain, levels=np.linspace(0.05, 0.95, 10), colors="white", linewidths=0.28, zorder=102)
+
+    small = 9.5  # 7 pt once the abstract is printed 13 cm wide
+    label(6, 13, "SongSieve", 21, bold=True)
+    label(x1 + 12, 12, r"Tufted Titmouse ($\mathit{Baeolophus\ bicolor}$), Powdermill", 10, "right", slate)
+    for y, head, sub in [
+        (48, "Field audio", "15-s recording"),
+        (95, "Species mask", "conditioned on the species"),
+        (134, "Verified audio", "passes both BirdNET checks"),
     ]:
-        label(6, yy, s, 11, color=c, bold=True, family=serif)
-    label(6, 11, "SongSieve", 17, bold=True, family=serif)
-    label(
-        494,
-        11,
-        "Tufted Titmouse, Powdermill   ·   1.1–4.1 s",
-        10,
-        "right",
-        slate,
-        style="italic",
-        family=serif,
-    )
-    label(
-        250,
-        190,
-        "No protected BirdNET detections lost in 8,942 field clips",
-        13,
-        "center",
-        ink,
-        True,
-        family=serif,
-    )
+        label(6, y - 5, head, 12, bold=True)
+        label(6, y + 5.5, sub, small, "left", slate)
+    for start, end in [(60, 84), (105, 123)]:
+        ax.annotate(
+            "",
+            xy=(14, end),
+            xytext=(14, start),
+            zorder=300,
+            arrowprops=dict(arrowstyle="-|>", color=slate, lw=0.5 * scale, mutation_scale=4.5, shrinkA=0, shrinkB=0),
+        )
+    ref, sel = outputs[0][0], chosen
+    def pointer(x, y, color=ink):
+        # A drawn arrow: the font's arrow glyph is too small at this size.
+        ax.annotate("", xy=(x + 7, y), xytext=(x, y), zorder=300, annotation_clip=False,
+                    arrowprops=dict(arrowstyle="-|>", color=color, lw=0.55 * scale, mutation_scale=4.2,
+                                    shrinkA=0, shrinkB=0))
+
+    fig.canvas.draw()
+    inverse = ax.transData.inverted()
+
+    def right_of(text):
+        box = text.get_window_extent()
+        return inverse.transform((box.x1, box.y0))[0]
+
+    head = label(6, 152, "Clip score, before", small, "left", slate, style="italic")
+    end = right_of(head)
+    pointer(end + 1.6, 152.6, slate)
+    label(end + 11, 152, "after", small, "left", slate, style="italic")
+    rows = [("BirdNET+ v3.0", ref["conf"], sel["conf"]), ("BirdNET v2.4", ref["conf24"], sel["conf24"])]
+    names = [label(6, 163 + 10.5 * i, name, small) for i, (name, _, _) in enumerate(rows)]
+    column = max(right_of(n) for n in names) + 3
+    for i, (_, before, after) in enumerate(rows):
+        y = 163 + 10.5 * i
+        first = label(column, y, f"{before:.2f}", small)
+        gap = right_of(first) + 2.2
+        pointer(gap, y + 0.6)
+        label(gap + 9.6, y, f"{after:.2f}", small)
+    ax.plot([x1 + 3, x1 + 3], [44, 74], color=slate, lw=0.4 * scale, zorder=300)
+    label(x1 + 9.5, 59, "1.6\u20133.7 kHz", small, "center", slate, rotation=90)
+    ax.plot([x0, x0 + second / 2], [181, 181], color=ink, lw=0.9 * scale, solid_capstyle="butt", zorder=300)
+    label(x0 + second / 4, 189, "0.5 s", small, "center", slate)
+    fx = x0 + second / 2 + 12
+    label(fx, 180, "No protected BirdNET detection lost in 8,942 field clips", 12.4, bold=True)
+    label(fx, 193, "and 96% of test mixtures were still enhanced under the same guarantee", small, "left", slate)
     fig.savefig(OUT / "graphical_abstract.png", dpi=500)
     fig.savefig(OUT / "graphical_abstract.pdf", metadata={"CreationDate": None})
     plt.close(fig)
@@ -178,7 +199,7 @@ def architecture(stft, gains, species):
     fig, ax, label, _line = sheet(480, 187, 6.5)
 
     def title(x, y, s, c=ink):
-        label(x, y, s, 12, "center", c, True, family="Liberation Sans")
+        label(x, y, s, 12, "center", c, True, family="Liberation Serif")
 
     title(72, 8, "Line-removed audio")
     title(408, 8, "Predicted mask")
@@ -267,7 +288,7 @@ def selection(outputs, stft, gains):
     ]
     fig, ax, label, line = sheet(480, 136, 6.5)
     ax.add_patch(Rectangle((394, 1), 85, 134, fc="#e8f1f8", ec="none"))
-    label(2, 12, "Test order", 11, bold=True, family="Liberation Sans")
+    label(2, 12, "Test order", 11, bold=True, family="Liberation Serif")
     arrow(ax, 61, 12, 132, 12)
     label(2, 36, "Candidate audio", 10, color=slate)
     for i, (name, bound) in enumerate(zip(["BirdNET+ v3.0", "BirdNET v2.4"], limits, strict=True)):

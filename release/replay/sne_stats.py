@@ -1,9 +1,9 @@
-"""Pre-specified statistics of the frozen field runs, one corpus at a time: research/ext3/FROZEN.txt (third corpus, Western
+"""Pre-specified statistics of the frozen field runs, one corpus at a time: notes/freeze_records/FROZEN_third_corpus.txt (third corpus, Western
 US / Sierra Nevada, Kahl et al. 2022, Zenodo 7050014), written BEFORE that corpus's outputs existed and validated on the two
 corpora that already had them (Sapsucker Woods 'ssw', Powdermill 'pm').
 
-Input  : research/<sub>/prospect_<ds>.json (prospect.py: unprocessed and SongSieve-delivered scores of every BirdNET+ V3.0
-         proposal >= 0.25, at most 6 per 15-s window) and research/<sub>/prospect_gen_<ds>.json (prospect_gen.py: the same
+Input  : results/<sub>/prospect_<ds>.json (prospect.py: unprocessed and SongSieve-delivered scores of every BirdNET+ V3.0
+         proposal >= 0.25, at most 6 per 15-s window) and results/<sub>/prospect_gen_<ds>.json (prospect_gen.py: the same
          proposals with stationary ('nr_stat') and non-stationary ('nr_ns') spectral gating inside the identical rule).
 Portable replay: inputs under results/, output under release/replay/outputs/.
 Unit   : a proposal = (15-s window, BirdNET+ V3.0 species >= 0.25 on the unprocessed window); annotation-matched if the corpus
@@ -37,7 +37,7 @@ SECONDARY (reported whatever their direction):
   S2 presence records: species-by-file and species-by-date records (matched = species annotated in the sampled windows of
      that file / date), V3.0 >= 0.8, Perch top-1 and the two-stage rule, all arms; species gaining / losing records; rare
      species (<= 5 annotated windows in the sample).
-  S3 newly promoted precision; unmatched detections per hour; bird-only sensitivity (taxon class from research/ds/taxonomy.csv;
+  S3 newly promoted precision; unmatched detections per hour; bird-only sensitivity (taxon class from results/ds/taxonomy.csv;
      frogs, insects, mammals, fish and sound labels excluded) of P1-P3 and S1.
   S4 per-species concentration of the Perch change (species up / down / unchanged; top-3 share; leave-top-3-out), for
      SongSieve minus unprocessed and minus each gating arm.
@@ -248,7 +248,7 @@ def budget_sweep(A, extra_of, score_of, budgets):
 
 
 def threshold_comparators(A, props, hours, transported):
-    """S1 / R6-T: grid, comparators, transported thresholds, curves"""
+    """S1: grid, comparators, transported thresholds, curves"""
     m = A["m"]; fk, fid = clusters(props, "f"); K = len(fk); o = dict(grid={}, arms_at_0_8={}, comparators={}, transported={}, paired={}, curves={})
     for t in GRID: o["grid"][f"{t / 1000:.3f}"] = counts(A, slice(None), det_v1(A, "unprocessed", t))
     for a in ARMS: o["arms_at_0_8"][a] = counts(A, slice(None), det_v1(A, a, 800)); o["arms_at_0_8"][a]["unmatched_per_hour"] = round(o["arms_at_0_8"][a]["unmatched"] / hours, 2)
@@ -270,7 +270,7 @@ def threshold_comparators(A, props, hours, transported):
     for budget_name, budget in (("SongSieve 0.8 unmatched", th["songsieve_unmatched"]), ("unprocessed 0.8 unmatched", o["arms_at_0_8"]["unprocessed"]["unmatched"])):
         o["curves"][budget_name] = {a: best_at_budget(A["c3_" + a], m, allp, budget) for a in ARMS}
     hi = max(3 * th["songsieve_unmatched"], 10); o["budget_sweep"] = budget_sweep(A, lambda a: allp, lambda a: A["c3_" + a], range(1, hi + 1))
-    P(f"S1 / R6-T  BirdNET+ V3.0 (matched / unmatched); {hours} h")
+    P(f"S1  BirdNET+ V3.0 (matched / unmatched); {hours} h")
     P("  unprocessed grid: " + "; ".join(f"{k}: {v['matched']} / {v['unmatched']}" for k, v in o["grid"].items()))
     P("  arms at 0.8: " + "; ".join(f"{a}: {v['matched']} / {v['unmatched']} ({v['unmatched_per_hour']}/h)" for a, v in o["arms_at_0_8"].items()))
     P(f"  raw at equal unmatched (t = {th['equal_unmatched'] / 1000:.3f}): {o['comparators']['equal_unmatched']['matched']} / {o['comparators']['equal_unmatched']['unmatched']}; "
@@ -289,7 +289,7 @@ def threshold_comparators(A, props, hours, transported):
 
 
 def two_stage_system(A, props, transported, th):
-    """S1b / R6-2S: two-stage system, V3.0 proposal >= t confirmed by Perch v2 top-1 on the same audio"""
+    """S1b: two-stage system, V3.0 proposal >= t confirmed by Perch v2 top-1 on the same audio"""
     m = A["m"]; fk, fid = clusters(props, "f"); K = len(fk)
     conf = lambda arm, t: (A["c3_" + arm] >= t) & A["p1_" + arm]
     sys_ = {"(b) unprocessed 0.8": conf("unprocessed", 800), f"(a1) unprocessed re-tuned equal-count {th['equal_count'] / 1000:.3f}": conf("unprocessed", th["equal_count"]),
@@ -324,7 +324,7 @@ def two_stage_system(A, props, transported, th):
     for bn, budget in (("(c) confirmed unmatched", cU), ("(b) confirmed unmatched", int((sys_["(b) unprocessed 0.8"] & ~m).sum()))):
         o["curves"][bn] = {a: best_at_budget(np.where(A["p1_" + a], A["c3_" + a], -1), m, A["p1_" + a], budget) for a in ARMS}
     hi = max(3 * cU, 10); o["budget_sweep"] = budget_sweep(A, lambda a: A["p1_" + a], lambda a: np.where(A["p1_" + a], A["c3_" + a], -1), range(1, hi + 1))
-    P("S1b / R6-2S  two-stage: BirdNET+ V3.0 >= t AND Perch v2 top-1 for the proposed species, same audio (confirmed matched / unmatched)")
+    P("S1b  two-stage: BirdNET+ V3.0 >= t AND Perch v2 top-1 for the proposed species, same audio (confirmed matched / unmatched)")
     for k, v in o["systems"].items(): P(f"  {k}: {v['matched']} / {v['unmatched']}")
     P(f"  raw threshold at (c)'s confirmed-unmatched count ({cU}): {o['raw_at_equal_confirmed_unmatched']}")
     for k, v in o["paired"].items():
@@ -344,7 +344,7 @@ def two_stage_system(A, props, transported, th):
 
 
 def presence_records(A, props, wins, eq_count_t):
-    """S2 / R6-P: presence records by file and by date"""
+    """S2: presence records by file and by date"""
     annwin = collections.Counter(s for w in wins for s in w["ann"])
     rare = {s for s, n in annwin.items() if n <= 5}
     ann_unit = {u: collections.defaultdict(set) for u in ("f", "day")}
@@ -380,7 +380,7 @@ def presence_records(A, props, wins, eq_count_t):
                     rec[a][f"matched_records_minus_{bname}"] = dict(est=int(Dc.sum()), ci=[float(np.percentile(B, 2.5)), float(np.percentile(B, 97.5))], p=float(min(1, 2 * min((B <= 0).mean(), (B >= 0).mean()))))
             for v in rec.values(): v.pop("_set"); v.pop("_um")
             ou["rules"][rn] = rec
-    P(f"S2 / R6-P  presence records (matched = species annotated in the sampled windows of that file / date); {o['annotated_species']} annotated species, {len(rare)} rare (<= 5 annotated windows)")
+    P(f"S2  presence records (matched = species annotated in the sampled windows of that file / date); {o['annotated_species']} annotated species, {len(rare)} rare (<= 5 annotated windows)")
     for un, ou in o["by"].items():
         P(f"  species-by-{un} ({ou['annotated_records']} annotated records):")
         for rn, rec in ou["rules"].items():

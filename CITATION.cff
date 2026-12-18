@@ -22,7 +22,7 @@ keywords:
   - edge-computing
 preferred-citation:
   type: article
-  title: "SongSieve: Bioacoustic foundation models in the loop for detection-preserving enhancement of bird vocalizations"
+  title: "SongSieve: Enhancing bird recordings without losing protected BirdNET detections by keeping bioacoustic foundation models in the loop"
   authors:
     - family-names: Bay
       given-names: "Yong Yi"
